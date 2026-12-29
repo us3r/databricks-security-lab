@@ -1,0 +1,1029 @@
+test,run,question,way,hits,exec_ms,compile_ms,read_files,pruned_files,read_bytes,io_cache_bytes
+order_comments,20261229T180758,"never seen, search_word",before,0,7835,155,256,0,20297103763,19742275738
+order_comments,20261229T180758,"attack on 5 days, search_word",before,5,8786,147,256,0,20297136638,20297128615
+order_comments,20261229T180758,"attack on 5 days, search_substring",before,5,7313,143,256,0,20297136791,20297130253
+order_comments,20261229T180758,"one UUID, search_substring",before,1,7485,122,256,0,20297138810,20297137461
+order_comments,20261229T180758,"one-day incident, LIKE",before,50,6044,137,256,0,20297140566,20297138950
+order_comments,20261229T180758,"common word, search_word",before,226786332,8715,149,256,0,20297525476,20297140729
+order_comments,20261229T180758,regex only,before,5,12235,135,256,0,20297565028,20297565028
+order_comments,20261229T180758,regex + search_word,before,5,12093,135,256,0,20297565028,20297565028
+order_comments,20261229T180758,regex + search_word,before,5,12219,172,256,0,20297565028,20297565028
+order_comments,20261229T180758,regex only,before,5,14234,152,256,0,20297565028,20297565028
+order_comments,20261229T180758,"common word, search_word",before,226786332,8343,153,256,0,20297565028,20297565028
+order_comments,20261229T180758,"one-day incident, LIKE",before,50,6543,137,256,0,20297565028,20297565028
+order_comments,20261229T180758,"one UUID, search_substring",before,1,8439,146,256,0,20297565028,20297565028
+order_comments,20261229T180758,"attack on 5 days, search_substring",before,5,7289,153,256,0,20297565028,20297565028
+order_comments,20261229T180758,"attack on 5 days, search_word",before,5,7699,137,256,0,20297565028,20297565028
+order_comments,20261229T180758,"never seen, search_word",before,0,8710,135,256,0,20297565028,20297565028
+order_comments,20261229T180758,"never seen, search_word",before,0,7706,161,256,0,20297565028,20297565028
+order_comments,20261229T180758,"attack on 5 days, search_word",before,5,7697,121,256,0,20297565028,20297565028
+order_comments,20261229T180758,"attack on 5 days, search_substring",before,5,8202,137,256,0,20297565028,20297565028
+order_comments,20261229T180758,"one UUID, search_substring",before,1,7479,128,256,0,20297565028,20297565028
+order_comments,20261229T180758,"one-day incident, LIKE",before,50,6918,128,256,0,20297565028,20297565028
+order_comments,20261229T180758,"common word, search_word",before,226786332,8293,139,256,0,20297565028,20297565028
+order_comments,20261229T180758,regex only,before,5,12542,126,256,0,20297565028,20297565028
+order_comments,20261229T180758,regex + search_word,before,5,14396,152,256,0,20297565028,20297565028
+order_comments,20261229T180925,"never seen, search_word",before,0,7678,112,256,0,20297565028,20297565028
+order_comments,20261229T180925,"attack on 5 days, search_word",before,5,7852,158,256,0,20297565028,20297565028
+order_comments,20261229T180925,"attack on 5 days, search_substring",before,5,7325,145,256,0,20297565028,20297565028
+order_comments,20261229T180925,"one UUID, search_substring",before,1,7395,174,256,0,20297565028,20297565028
+order_comments,20261229T180925,"one-day incident, LIKE",before,50,6107,147,256,0,20297565028,20297565028
+order_comments,20261229T180925,"common word, search_word",before,226786332,8322,156,256,0,20297565028,20297565028
+order_comments,20261229T180925,regex only,before,5,13804,130,256,0,20297565028,20297565028
+order_comments,20261229T180925,regex + search_word,before,5,14228,182,256,0,20297565028,20297565028
+order_comments,20261229T182120,"never seen, search_word",after,0,638,291,16,512,12084641,3670016
+order_comments,20261229T182120,"attack on 5 days, search_word",after,5,1384,243,21,507,1083891005,422853044
+order_comments,20261229T182120,"attack on 5 days, search_substring",after,5,2072,294,101,507,1000735950,433803707
+order_comments,20261229T182120,"one UUID, search_substring",after,1,619,195,97,511,658017478,658017478
+order_comments,20261229T182120,"one-day incident, LIKE",after,50,1088,212,97,511,806763826,674826827
+order_comments,20261229T182120,"common word, search_word",after,226786332,8480,239,256,0,20297565028,20297565028
+order_comments,20261229T182120,regex only,after,5,14090,138,256,0,20297565028,20297565028
+order_comments,20261229T182120,regex + search_word,after,5,1013,303,21,507,1083523499,1083523499
+order_comments,20261229T182120,regex + search_word,after,5,1019,244,21,507,1083523499,1083523499
+order_comments,20261229T182120,regex only,after,5,12552,131,256,0,20297565028,20297565028
+order_comments,20261229T182120,"common word, search_word",after,226786332,8454,237,256,0,20297565028,20297565028
+order_comments,20261229T182120,"one-day incident, LIKE",after,50,638,267,97,511,806771558,806771558
+order_comments,20261229T182120,"one UUID, search_substring",after,1,654,202,97,511,789888034,789888034
+order_comments,20261229T182120,"attack on 5 days, search_substring",after,5,769,223,101,507,1135709819,1135709819
+order_comments,20261229T182120,"attack on 5 days, search_word",after,5,736,306,21,507,1083523499,1083523499
+order_comments,20261229T182120,"never seen, search_word",after,0,206,248,16,512,670167024,670167024
+order_comments,20261229T182120,"never seen, search_word",after,0,205,246,16,512,670167024,670167024
+order_comments,20261229T182120,"attack on 5 days, search_word",after,5,733,255,21,507,1083523499,1083523499
+order_comments,20261229T182120,"attack on 5 days, search_substring",after,5,716,210,101,507,1135709819,1135709819
+order_comments,20261229T182120,"one UUID, search_substring",after,1,634,201,97,511,789888034,789888034
+order_comments,20261229T182120,"one-day incident, LIKE",after,50,605,199,97,511,806771558,806771558
+order_comments,20261229T182120,"common word, search_word",after,226786332,8352,205,256,0,20297565028,20297565028
+order_comments,20261229T182120,regex only,after,5,14128,129,256,0,20297565028,20297565028
+order_comments,20261229T182120,regex + search_word,after,5,1018,330,21,507,1083523499,1083523499
+order_comments_paired,20261229T190652,absent,no index,0,11890,168,256,0,20296649895,9580713831
+order_comments_paired,20261229T190652,absent,index,0,529,475,41,512,291461632,291156100
+order_comments_paired,20261229T190652,attack word,no index,5,8468,169,256,0,20297118182,19885136246
+order_comments_paired,20261229T190652,attack word,index,5,956,462,46,507,747943339,747940237
+order_comments_paired,20261229T190652,uuid,no index,1,7957,169,256,0,20297138810,20297137461
+order_comments_paired,20261229T190652,uuid,index,1,10296,575,256,0,20296881045,14452099836
+order_comments_paired,20261229T190652,incident LIKE,no index,50,6505,212,256,0,20297140566,20297138950
+order_comments_paired,20261229T190652,incident LIKE,index,50,7061,302,256,0,20297144144,20297142528
+order_comments_paired,20261229T190652,common,no index,226786332,10039,196,256,0,20297525476,20297140729
+order_comments_paired,20261229T190652,common,index,226786332,8609,367,256,0,20297545528,20297355951
+order_comments_paired,20261229T190652,regex only,no index,5,13042,213,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex only,index,5,12269,186,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex + insensitive word,no index,5,12984,181,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex + insensitive word,index,5,1186,445,46,507,747943659,747943659
+order_comments_paired,20261229T190652,regex + insensitive word,index,5,1203,415,46,507,747943659,747943659
+order_comments_paired,20261229T190652,regex + insensitive word,no index,5,14418,192,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex only,index,5,11980,212,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex only,no index,5,13125,189,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,common,index,226786332,8178,366,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,common,no index,226786332,8913,177,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,incident LIKE,index,50,6366,272,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,incident LIKE,no index,50,7006,201,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,uuid,index,1,8745,274,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,uuid,no index,1,8564,167,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,attack word,index,5,905,461,46,507,747943659,747943659
+order_comments_paired,20261229T190652,attack word,no index,5,8804,157,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,absent,index,0,326,439,41,512,334587184,334587184
+order_comments_paired,20261229T190652,absent,no index,0,8373,152,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,absent,no index,0,8413,192,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,absent,index,0,319,461,41,512,334587184,334587184
+order_comments_paired,20261229T190652,attack word,no index,5,8648,154,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,attack word,index,5,870,426,46,507,747943659,747943659
+order_comments_paired,20261229T190652,uuid,no index,1,8060,169,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,uuid,index,1,8439,274,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,incident LIKE,no index,50,6485,179,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,incident LIKE,index,50,6128,285,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,common,no index,226786332,8800,168,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,common,index,226786332,8425,362,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex only,no index,5,14473,177,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex only,index,5,14171,179,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex + insensitive word,no index,5,12902,192,256,0,20297565028,20297565028
+order_comments_paired,20261229T190652,regex + insensitive word,index,5,1162,448,46,507,747943659,747943659
+command_lines,20261229T171816,"attack, word",cmd_base,5,2559,94,64,0,2697207435,0
+command_lines,20261229T171816,"attack, word",cmd_search,5,2755,158,64,0,2697207435,0
+command_lines,20261229T171816,"attack, word",cmd_base + process_name,5,1165,102,64,0,2768356633,2697501527
+command_lines,20261229T171816,"attack, exact text",cmd_base,5,1379,94,64,0,2697501527,2697501527
+command_lines,20261229T171816,"attack, exact text",cmd_search,5,1341,117,64,0,2697501527,2697501527
+command_lines,20261229T171816,"attack, exact text",cmd_base + process_name,5,1093,110,64,0,2770611570,2732242529
+command_lines,20261229T171816,single download,cmd_base,1,1620,96,64,0,2712147488,2697501527
+command_lines,20261229T171816,single download,cmd_search,1,1675,123,64,0,2712147488,2697501527
+command_lines,20261229T171816,never seen,cmd_base,0,1398,100,64,0,2712148006,2712148006
+command_lines,20261229T171816,never seen,cmd_search,0,1386,118,64,0,2712148006,2712148006
+command_lines,20261229T171816,common word,cmd_base,20004924,2155,95,64,0,3455045944,2712148006
+command_lines,20261229T171816,common word,cmd_search,20004924,2136,120,64,0,3455045944,2712148006
+command_lines,20261229T171816,naive rule: EncodedCommand,cmd_base,0,1157,98,64,0,2634058659,2634058659
+command_lines,20261229T171816,naive rule: EncodedCommand,cmd_base,0,1223,102,64,0,2634058659,2634058659
+command_lines,20261229T171816,common word,cmd_search,20004924,1790,112,64,0,3455072148,3455072148
+command_lines,20261229T171816,common word,cmd_base,20004924,1785,102,64,0,3455072148,3455072148
+command_lines,20261229T171816,never seen,cmd_search,0,1483,115,64,0,3455072148,3455072148
+command_lines,20261229T171816,never seen,cmd_base,0,1408,95,64,0,3455072148,3455072148
+command_lines,20261229T171816,single download,cmd_search,1,1399,123,64,0,3455072148,3455072148
+command_lines,20261229T171816,single download,cmd_base,1,1436,95,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, exact text",cmd_base + process_name,5,1086,102,64,0,3530542485,3530542485
+command_lines,20261229T171816,"attack, exact text",cmd_search,5,1404,127,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, exact text",cmd_base,5,1405,94,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, word",cmd_base + process_name,5,1048,105,64,0,3530542485,3530542485
+command_lines,20261229T171816,"attack, word",cmd_search,5,1453,122,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, word",cmd_base,5,1425,96,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, word",cmd_base,5,1427,136,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, word",cmd_search,5,1439,133,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, word",cmd_base + process_name,5,1099,102,64,0,3530542485,3530542485
+command_lines,20261229T171816,"attack, exact text",cmd_base,5,1363,102,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, exact text",cmd_search,5,1493,115,64,0,3455072148,3455072148
+command_lines,20261229T171816,"attack, exact text",cmd_base + process_name,5,1070,109,64,0,3530542485,3530542485
+command_lines,20261229T171816,single download,cmd_base,1,1397,92,64,0,3455072148,3455072148
+command_lines,20261229T171816,single download,cmd_search,1,1373,130,64,0,3455072148,3455072148
+command_lines,20261229T171816,never seen,cmd_base,0,1461,92,64,0,3455072148,3455072148
+command_lines,20261229T171816,never seen,cmd_search,0,1382,112,64,0,3455072148,3455072148
+command_lines,20261229T171816,common word,cmd_base,20004924,1771,99,64,0,3455072148,3455072148
+command_lines,20261229T171816,common word,cmd_search,20004924,1666,142,64,0,3455072148,3455072148
+command_lines,20261229T171816,naive rule: EncodedCommand,cmd_base,0,1112,99,64,0,2634058659,2634058659
+command_lines,20261229T172807,"attack, word",cmd_base,5,1451,93,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, word",cmd_search,5,2490,288,35,123,1336288104,267075363
+command_lines,20261229T172807,"attack, word",cmd_base + process_name,5,1120,156,64,0,3530542485,3530542485
+command_lines,20261229T172807,"attack, exact text",cmd_base,5,1283,90,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, exact text",cmd_search,5,1382,264,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, exact text",cmd_base + process_name,5,1031,115,64,0,3530542485,3530542485
+command_lines,20261229T172807,single download,cmd_base,1,1416,108,64,0,3455072148,3455072148
+command_lines,20261229T172807,single download,cmd_search,1,1182,272,31,127,1179588704,1146978570
+command_lines,20261229T172807,never seen,cmd_base,0,1380,92,64,0,3455072148,3455072148
+command_lines,20261229T172807,never seen,cmd_search,0,458,290,30,128,1121156129,1121156129
+command_lines,20261229T172807,common word,cmd_base,20004924,1610,95,64,0,3455072148,3455072148
+command_lines,20261229T172807,common word,cmd_search,20004924,1640,208,64,0,3455072148,3455072148
+command_lines,20261229T172807,naive rule: EncodedCommand,cmd_base,0,1111,102,64,0,2634058659,2634058659
+command_lines,20261229T172807,naive rule: EncodedCommand,cmd_base,0,1146,146,64,0,2634058659,2634058659
+command_lines,20261229T172807,common word,cmd_search,20004924,1633,245,64,0,3455072148,3455072148
+command_lines,20261229T172807,common word,cmd_base,20004924,1600,103,64,0,3455072148,3455072148
+command_lines,20261229T172807,never seen,cmd_search,0,449,284,30,128,1121156129,1121156129
+command_lines,20261229T172807,never seen,cmd_base,0,1394,99,64,0,3455072148,3455072148
+command_lines,20261229T172807,single download,cmd_search,1,820,281,31,127,1182779109,1182779109
+command_lines,20261229T172807,single download,cmd_base,1,1395,91,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, exact text",cmd_base + process_name,5,1074,116,64,0,3530542485,3530542485
+command_lines,20261229T172807,"attack, exact text",cmd_search,5,1515,170,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, exact text",cmd_base,5,1335,94,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, word",cmd_base + process_name,5,1062,104,64,0,3530542485,3530542485
+command_lines,20261229T172807,"attack, word",cmd_search,5,783,330,35,123,1388231492,1388231492
+command_lines,20261229T172807,"attack, word",cmd_base,5,1443,95,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, word",cmd_base,5,1446,133,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, word",cmd_search,5,790,301,35,123,1388231492,1388231492
+command_lines,20261229T172807,"attack, word",cmd_base + process_name,5,1159,101,64,0,3530542485,3530542485
+command_lines,20261229T172807,"attack, exact text",cmd_base,5,1357,96,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, exact text",cmd_search,5,1298,160,64,0,3455072148,3455072148
+command_lines,20261229T172807,"attack, exact text",cmd_base + process_name,5,1006,98,64,0,3530542485,3530542485
+command_lines,20261229T172807,single download,cmd_base,1,1345,93,64,0,3455072148,3455072148
+command_lines,20261229T172807,single download,cmd_search,1,767,284,31,127,1182779109,1182779109
+command_lines,20261229T172807,never seen,cmd_base,0,1402,92,64,0,3455072148,3455072148
+command_lines,20261229T172807,never seen,cmd_search,0,525,252,30,128,1121156129,1121156129
+command_lines,20261229T172807,common word,cmd_base,20004924,1723,94,64,0,3455072148,3455072148
+command_lines,20261229T172807,common word,cmd_search,20004924,1787,208,64,0,3455072148,3455072148
+command_lines,20261229T172807,naive rule: EncodedCommand,cmd_base,0,1192,97,64,0,2634058659,2634058659
+command_lines,20261229T182243,"attack, word",cmd_base,5,1715,88,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, word",cmd_search,5,896,575,35,123,2233009805,2233009805
+command_lines,20261229T182243,"attack, word",cmd_base + process_name,5,1383,92,64,0,3530453736,3494473216
+command_lines,20261229T182243,"attack, exact text",cmd_base,5,1369,101,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, exact text",cmd_search,5,1627,167,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, exact text",cmd_base + process_name,5,1092,87,64,0,3519927897,3519927897
+command_lines,20261229T182243,single download,cmd_base,1,1419,109,64,0,3455072148,3455072148
+command_lines,20261229T182243,single download,cmd_search,1,776,286,31,127,2027557422,2027557422
+command_lines,20261229T182243,never seen,cmd_base,0,1495,84,64,0,3455072148,3455072148
+command_lines,20261229T182243,never seen,cmd_search,0,475,264,30,128,1965934442,1965934442
+command_lines,20261229T182243,common word,cmd_base,20004924,2016,96,64,0,3455072148,3455072148
+command_lines,20261229T182243,common word,cmd_search,20004924,1822,223,64,0,3455072148,3455072148
+command_lines,20261229T182243,naive rule: EncodedCommand,cmd_base,0,1223,97,64,0,2634058659,2634058659
+command_lines,20261229T182243,naive rule: EncodedCommand,cmd_base,0,1119,90,64,0,2634058659,2634058659
+command_lines,20261229T182243,common word,cmd_search,20004924,1624,232,64,0,3455072148,3455072148
+command_lines,20261229T182243,common word,cmd_base,20004924,1695,111,64,0,3455072148,3455072148
+command_lines,20261229T182243,never seen,cmd_search,0,444,272,30,128,1965934442,1965934442
+command_lines,20261229T182243,never seen,cmd_base,0,1376,88,64,0,3455072148,3455072148
+command_lines,20261229T182243,single download,cmd_search,1,756,291,31,127,2027557422,2027557422
+command_lines,20261229T182243,single download,cmd_base,1,1425,88,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, exact text",cmd_base + process_name,5,1060,104,64,0,3530542485,3530542485
+command_lines,20261229T182243,"attack, exact text",cmd_search,5,1521,165,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, exact text",cmd_base,5,1317,87,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, word",cmd_base + process_name,5,1070,94,64,0,3530542485,3530542485
+command_lines,20261229T182243,"attack, word",cmd_search,5,708,279,35,123,2233009805,2233009805
+command_lines,20261229T182243,"attack, word",cmd_base,5,1476,85,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, word",cmd_base,5,1481,87,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, word",cmd_search,5,737,336,35,123,2233009805,2233009805
+command_lines,20261229T182243,"attack, word",cmd_base + process_name,5,1063,88,64,0,3530542485,3530542485
+command_lines,20261229T182243,"attack, exact text",cmd_base,5,1360,84,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, exact text",cmd_search,5,1334,148,64,0,3455072148,3455072148
+command_lines,20261229T182243,"attack, exact text",cmd_base + process_name,5,1050,107,64,0,3530542485,3530542485
+command_lines,20261229T182243,single download,cmd_base,1,1363,93,64,0,3455072148,3455072148
+command_lines,20261229T182243,single download,cmd_search,1,765,247,31,127,2027557422,2027557422
+command_lines,20261229T182243,never seen,cmd_base,0,1431,86,64,0,3455072148,3455072148
+command_lines,20261229T182243,never seen,cmd_search,0,506,291,30,128,1965934442,1965934442
+command_lines,20261229T182243,common word,cmd_base,20004924,1654,92,64,0,3455072148,3455072148
+command_lines,20261229T182243,common word,cmd_search,20004924,1667,202,64,0,3455072148,3455072148
+command_lines,20261229T182243,naive rule: EncodedCommand,cmd_base,0,1110,92,64,0,2634058659,2634058659
+windows_events,20261229T164520,1 event,base: process_name = ,1,128,182,1,15,1736436,1736436
+windows_events,20261229T164520,1 event,base: search_word(message),1,1192,256,16,0,905999124,905999124
+windows_events,20261229T164520,1 event,search: search_word(message),1,2366,191,16,0,905058987,0
+windows_events,20261229T164520,1 event,base: search_substring(message),1,1156,121,16,0,905999124,905999124
+windows_events,20261229T164520,1 event,search: search_substring(message),1,1130,203,16,0,905232582,905232582
+windows_events,20261229T164520,1 event,search: search_substring(message),1,1200,131,16,0,905232582,905232582
+windows_events,20261229T164520,1 event,base: search_substring(message),1,1140,112,16,0,905999124,905999124
+windows_events,20261229T164520,1 event,search: search_word(message),1,1131,139,16,0,905232582,905232582
+windows_events,20261229T164520,1 event,base: search_word(message),1,1197,127,16,0,905999124,905999124
+windows_events,20261229T164520,1 event,base: process_name = ,1,130,120,1,15,1736436,1736436
+windows_events,20261229T164520,1 event,base: process_name = ,1,126,172,1,15,1736436,1736436
+windows_events,20261229T164520,1 event,base: search_word(message),1,1175,108,16,0,905999124,905999124
+windows_events,20261229T164520,1 event,search: search_word(message),1,1184,127,16,0,905232582,905232582
+windows_events,20261229T164520,1 event,base: search_substring(message),1,1114,118,16,0,905999124,905999124
+windows_events,20261229T164520,1 event,search: search_substring(message),1,1097,131,16,0,905232582,905232582
+windows_events,20261229T164520,4 files,base: process_name = ,16,141,114,14,2,23123466,23123466
+windows_events,20261229T164520,4 files,base: search_word(message),17,1227,117,16,0,905999124,905999124
+windows_events,20261229T164520,4 files,search: search_word(message),17,1187,133,16,0,905346094,905232582
+windows_events,20261229T164520,4 files,base: search_substring(message),17,1108,111,16,0,905999124,905999124
+windows_events,20261229T164520,4 files,search: search_substring(message),17,1135,156,16,0,905354749,905354749
+windows_events,20261229T164520,4 files,search: search_substring(message),17,1116,144,16,0,905354749,905354749
+windows_events,20261229T164520,4 files,base: search_substring(message),17,1081,105,16,0,905999124,905999124
+windows_events,20261229T164520,4 files,search: search_word(message),17,1158,131,16,0,905354749,905354749
+windows_events,20261229T164520,4 files,base: search_word(message),17,1165,124,16,0,905999124,905999124
+windows_events,20261229T164520,4 files,base: process_name = ,16,141,117,14,2,23123466,23123466
+windows_events,20261229T164520,4 files,base: process_name = ,16,169,112,14,2,23123466,23123466
+windows_events,20261229T164520,4 files,base: search_word(message),17,1101,144,16,0,905999124,905999124
+windows_events,20261229T164520,4 files,search: search_word(message),17,1169,139,16,0,905354749,905354749
+windows_events,20261229T164520,4 files,base: search_substring(message),17,1138,117,16,0,905999124,905999124
+windows_events,20261229T164520,4 files,search: search_substring(message),17,1074,124,16,0,905354749,905354749
+windows_events,20261229T164520,all files,base: process_name = ,2668651,179,132,16,0,26205279,26205279
+windows_events,20261229T164520,all files,base: search_word(message),2668651,1173,118,16,0,905999124,905999124
+windows_events,20261229T164520,all files,search: search_word(message),2668651,1299,136,16,0,905952068,905354749
+windows_events,20261229T164520,all files,base: search_substring(message),2668651,1181,108,16,0,905999124,905999124
+windows_events,20261229T164520,all files,search: search_substring(message),2668651,1133,135,16,0,905999124,905999124
+windows_events,20261229T164520,all files,search: search_substring(message),2668651,1120,137,16,0,905999124,905999124
+windows_events,20261229T164520,all files,base: search_substring(message),2668651,1126,144,16,0,905999124,905999124
+windows_events,20261229T164520,all files,search: search_word(message),2668651,1169,123,16,0,905999124,905999124
+windows_events,20261229T164520,all files,base: search_word(message),2668651,1216,142,16,0,905999124,905999124
+windows_events,20261229T164520,all files,base: process_name = ,2668651,186,118,16,0,26205279,26205279
+windows_events,20261229T164520,all files,base: process_name = ,2668651,171,117,16,0,26205279,26205279
+windows_events,20261229T164520,all files,base: search_word(message),2668651,1157,107,16,0,905999124,905999124
+windows_events,20261229T164520,all files,search: search_word(message),2668651,1156,152,16,0,905999124,905999124
+windows_events,20261229T164520,all files,base: search_substring(message),2668651,1139,111,16,0,905999124,905999124
+windows_events,20261229T164520,all files,search: search_substring(message),2668651,1164,130,16,0,905999124,905999124
+windows_events,20261229T164520,absent,base: process_name = ,0,62,107,0,0,0,0
+windows_events,20261229T164520,absent,base: search_word(message),0,1108,107,16,0,905999124,905999124
+windows_events,20261229T164520,absent,search: search_word(message),0,1165,129,16,0,905999124,905999124
+windows_events,20261229T164520,absent,base: search_substring(message),0,1043,111,16,0,905999124,905999124
+windows_events,20261229T164520,absent,search: search_substring(message),0,1193,151,16,0,905999124,905999124
+windows_events,20261229T164520,absent,search: search_substring(message),0,1090,168,16,0,905999124,905999124
+windows_events,20261229T164520,absent,base: search_substring(message),0,1095,122,16,0,905999124,905999124
+windows_events,20261229T164520,absent,search: search_word(message),0,1135,133,16,0,905999124,905999124
+windows_events,20261229T164520,absent,base: search_word(message),0,1114,140,16,0,905999124,905999124
+windows_events,20261229T164520,absent,base: process_name = ,0,55,103,0,0,0,0
+windows_events,20261229T164520,absent,base: process_name = ,0,60,102,0,0,0,0
+windows_events,20261229T164520,absent,base: search_word(message),0,1153,103,16,0,905999124,905999124
+windows_events,20261229T164520,absent,search: search_word(message),0,1138,206,16,0,905999124,905999124
+windows_events,20261229T164520,absent,base: search_substring(message),0,1076,135,16,0,905999124,905999124
+windows_events,20261229T164520,absent,search: search_substring(message),0,1098,131,16,0,905999124,905999124
+windows_events,20261229T165639,1 event,base: process_name = ,1,112,121,1,15,1736436,1736436
+windows_events,20261229T165639,1 event,base: search_word(message),1,1173,106,16,0,905999124,905999124
+windows_events,20261229T165639,1 event,search: search_word(message),1,1892,796,2,33,168831912,60822780
+windows_events,20261229T165639,1 event,base: search_substring(message),1,1098,113,16,0,905999124,905999124
+windows_events,20261229T165639,1 event,search: search_substring(message),1,1463,462,3,35,289486319,61084924
+windows_events,20261229T165639,1 event,search: search_substring(message),1,748,269,3,35,314786177,314786177
+windows_events,20261229T165639,1 event,base: search_substring(message),1,1063,112,16,0,905999124,905999124
+windows_events,20261229T165639,1 event,search: search_word(message),1,863,340,2,33,176326150,176326150
+windows_events,20261229T165639,1 event,base: search_word(message),1,1159,123,16,0,905999124,905999124
+windows_events,20261229T165639,1 event,base: process_name = ,1,115,110,1,15,1736436,1736436
+windows_events,20261229T165639,1 event,base: process_name = ,1,115,155,1,15,1736436,1736436
+windows_events,20261229T165639,1 event,base: search_word(message),1,1137,106,16,0,905999124,905999124
+windows_events,20261229T165639,1 event,search: search_word(message),1,876,330,2,33,176326150,176326150
+windows_events,20261229T165639,1 event,base: search_substring(message),1,1100,106,16,0,905999124,905999124
+windows_events,20261229T165639,1 event,search: search_substring(message),1,765,271,3,35,314786177,314786177
+windows_events,20261229T165639,4 files,base: process_name = ,16,177,134,14,2,23123466,23123466
+windows_events,20261229T165639,4 files,base: search_word(message),17,1178,131,16,0,905999124,905999124
+windows_events,20261229T165639,4 files,search: search_word(message),17,867,373,5,30,344851092,344851092
+windows_events,20261229T165639,4 files,base: search_substring(message),17,1074,114,16,0,905999124,905999124
+windows_events,20261229T165639,4 files,search: search_substring(message),17,1331,257,7,31,520196279,371954469
+windows_events,20261229T165639,4 files,search: search_substring(message),17,748,269,7,31,536155043,536155043
+windows_events,20261229T165639,4 files,base: search_substring(message),17,1043,107,16,0,905999124,905999124
+windows_events,20261229T165639,4 files,search: search_word(message),17,873,313,5,30,344851092,344851092
+windows_events,20261229T165639,4 files,base: search_word(message),17,1165,107,16,0,905999124,905999124
+windows_events,20261229T165639,4 files,base: process_name = ,16,123,120,14,2,23123466,23123466
+windows_events,20261229T165639,4 files,base: process_name = ,16,145,106,14,2,23123466,23123466
+windows_events,20261229T165639,4 files,base: search_word(message),17,1123,103,16,0,905999124,905999124
+windows_events,20261229T165639,4 files,search: search_word(message),17,865,335,5,30,344851092,344851092
+windows_events,20261229T165639,4 files,base: search_substring(message),17,1074,113,16,0,905999124,905999124
+windows_events,20261229T165639,4 files,search: search_substring(message),17,803,392,7,31,536155043,536155043
+windows_events,20261229T165639,all files,base: process_name = ,2668651,186,116,16,0,26205279,26205279
+windows_events,20261229T165639,all files,base: search_word(message),2668651,1148,108,16,0,905999124,905999124
+windows_events,20261229T165639,all files,search: search_word(message),2668651,1428,328,17,18,1021764638,1021764638
+windows_events,20261229T165639,all files,base: search_substring(message),2668651,1149,119,16,0,905999124,905999124
+windows_events,20261229T165639,all files,search: search_substring(message),2668651,1097,195,16,0,905999124,905999124
+windows_events,20261229T165639,all files,search: search_substring(message),2668651,1126,178,16,0,905999124,905999124
+windows_events,20261229T165639,all files,base: search_substring(message),2668651,1114,135,16,0,905999124,905999124
+windows_events,20261229T165639,all files,search: search_word(message),2668651,1460,324,17,18,1021764638,1021764638
+windows_events,20261229T165639,all files,base: search_word(message),2668651,1158,107,16,0,905999124,905999124
+windows_events,20261229T165639,all files,base: process_name = ,2668651,157,110,16,0,26205279,26205279
+windows_events,20261229T165639,all files,base: process_name = ,2668651,158,112,16,0,26205279,26205279
+windows_events,20261229T165639,all files,base: search_word(message),2668651,1170,117,16,0,905999124,905999124
+windows_events,20261229T165639,all files,search: search_word(message),2668651,1463,336,17,18,1021764638,1021764638
+windows_events,20261229T165639,all files,base: search_substring(message),2668651,1141,107,16,0,905999124,905999124
+windows_events,20261229T165639,all files,search: search_substring(message),2668651,1115,185,16,0,905999124,905999124
+windows_events,20261229T165639,absent,base: process_name = ,0,56,114,0,0,0,0
+windows_events,20261229T165639,absent,base: search_word(message),0,1116,114,16,0,905999124,905999124
+windows_events,20261229T165639,absent,search: search_word(message),0,344,326,1,34,115765514,115765514
+windows_events,20261229T165639,absent,base: search_substring(message),0,1069,118,16,0,905999124,905999124
+windows_events,20261229T165639,absent,search: search_substring(message),0,920,275,2,36,258756985,98025089
+windows_events,20261229T165639,absent,search: search_substring(message),0,269,274,2,36,275537385,275537385
+windows_events,20261229T165639,absent,base: search_substring(message),0,1056,175,16,0,905999124,905999124
+windows_events,20261229T165639,absent,search: search_word(message),0,335,367,1,34,115765514,115765514
+windows_events,20261229T165639,absent,base: search_word(message),0,1202,109,16,0,905999124,905999124
+windows_events,20261229T165639,absent,base: process_name = ,0,62,111,0,0,0,0
+windows_events,20261229T165639,absent,base: process_name = ,0,68,138,0,0,0,0
+windows_events,20261229T165639,absent,base: search_word(message),0,1131,120,16,0,905999124,905999124
+windows_events,20261229T165639,absent,search: search_word(message),0,349,335,1,34,115765514,115765514
+windows_events,20261229T165639,absent,base: search_substring(message),0,1145,110,16,0,905999124,905999124
+windows_events,20261229T165639,absent,search: search_substring(message),0,231,264,2,36,275537385,275537385
+windows_events,20261229T172933,1 event,base: process_name = ,1,109,97,1,15,1736436,1736436
+windows_events,20261229T172933,1 event,base: search_word(message),1,1215,101,16,0,905999124,905999124
+windows_events,20261229T172933,1 event,search: search_word(message),1,919,367,2,33,176326150,176326150
+windows_events,20261229T172933,1 event,base: search_substring(message),1,1095,100,16,0,905999124,905999124
+windows_events,20261229T172933,1 event,search: search_substring(message),1,1463,233,4,50,278102583,60560636
+windows_events,20261229T172933,1 event,fields: process_name = ,1,337,211,1,7,2990386,0
+windows_events,20261229T172933,1 event,fields: search_word(process_name),1,565,113,8,0,23370523,2995599
+windows_events,20261229T172933,1 event,fields: search_word(process_name),1,226,116,8,0,23371457,23371457
+windows_events,20261229T172933,1 event,fields: process_name = ,1,77,105,1,7,2995599,2995599
+windows_events,20261229T172933,1 event,search: search_substring(message),1,715,237,4,50,300710721,300710721
+windows_events,20261229T172933,1 event,base: search_substring(message),1,1069,100,16,0,905999124,905999124
+windows_events,20261229T172933,1 event,search: search_word(message),1,832,339,2,33,176326150,176326150
+windows_events,20261229T172933,1 event,base: search_word(message),1,1135,97,16,0,905999124,905999124
+windows_events,20261229T172933,1 event,base: process_name = ,1,103,97,1,15,1736436,1736436
+windows_events,20261229T172933,1 event,base: process_name = ,1,105,97,1,15,1736436,1736436
+windows_events,20261229T172933,1 event,base: search_word(message),1,1156,95,16,0,905999124,905999124
+windows_events,20261229T172933,1 event,search: search_word(message),1,838,309,2,33,176326150,176326150
+windows_events,20261229T172933,1 event,base: search_substring(message),1,1073,93,16,0,905999124,905999124
+windows_events,20261229T172933,1 event,search: search_substring(message),1,707,216,4,50,300710721,300710721
+windows_events,20261229T172933,1 event,fields: process_name = ,1,85,104,1,7,2995599,2995599
+windows_events,20261229T172933,1 event,fields: search_word(process_name),1,210,104,8,0,23371457,23371457
+windows_events,20261229T172933,4 files,base: process_name = ,16,113,98,14,2,23123466,23123466
+windows_events,20261229T172933,4 files,base: search_word(message),17,1084,109,16,0,905999124,905999124
+windows_events,20261229T172933,4 files,search: search_word(message),17,853,302,5,30,344851092,344851092
+windows_events,20261229T172933,4 files,base: search_substring(message),17,1084,101,16,0,905999124,905999124
+windows_events,20261229T172933,4 files,search: search_substring(message),17,1381,242,7,47,486728287,356511328
+windows_events,20261229T172933,4 files,fields: process_name = ,16,212,107,7,1,20847452,20666419
+windows_events,20261229T172933,4 files,fields: search_word(process_name),16,207,159,8,0,23565548,23565548
+windows_events,20261229T172933,4 files,fields: search_word(process_name),16,210,102,8,0,23565548,23565548
+windows_events,20261229T172933,4 files,fields: process_name = ,16,125,103,7,1,20860510,20860510
+windows_events,20261229T172933,4 files,search: search_substring(message),17,727,236,7,47,500401410,500401410
+windows_events,20261229T172933,4 files,base: search_substring(message),17,1094,103,16,0,905999124,905999124
+windows_events,20261229T172933,4 files,search: search_word(message),17,870,264,5,30,344851092,344851092
+windows_events,20261229T172933,4 files,base: search_word(message),17,1093,122,16,0,905999124,905999124
+windows_events,20261229T172933,4 files,base: process_name = ,16,127,95,14,2,23123466,23123466
+windows_events,20261229T172933,4 files,base: process_name = ,16,132,97,14,2,23123466,23123466
+windows_events,20261229T172933,4 files,base: search_word(message),17,1186,94,16,0,905999124,905999124
+windows_events,20261229T172933,4 files,search: search_word(message),17,845,268,5,30,344851092,344851092
+windows_events,20261229T172933,4 files,base: search_substring(message),17,1072,120,16,0,905999124,905999124
+windows_events,20261229T172933,4 files,search: search_substring(message),17,732,224,7,47,500401410,500401410
+windows_events,20261229T172933,4 files,fields: process_name = ,16,123,115,7,1,20860510,20860510
+windows_events,20261229T172933,4 files,fields: search_word(process_name),16,224,108,8,0,23565548,23565548
+windows_events,20261229T172933,all files,base: process_name = ,2668651,171,129,16,0,26205279,26205279
+windows_events,20261229T172933,all files,base: search_word(message),2668651,1133,91,16,0,905999124,905999124
+windows_events,20261229T172933,all files,search: search_word(message),2668651,1435,293,17,18,1021764638,1021764638
+windows_events,20261229T172933,all files,base: search_substring(message),2668651,1096,90,16,0,905999124,905999124
+windows_events,20261229T172933,all files,search: search_substring(message),2668651,1042,163,16,0,905999124,905999124
+windows_events,20261229T172933,all files,fields: process_name = ,2668651,239,162,8,0,24063921,23565548
+windows_events,20261229T172933,all files,fields: search_word(process_name),2668651,230,126,8,0,24102833,24102833
+windows_events,20261229T172933,all files,fields: search_word(process_name),2668651,230,116,8,0,24102833,24102833
+windows_events,20261229T172933,all files,fields: process_name = ,2668651,133,106,8,0,24102833,24102833
+windows_events,20261229T172933,all files,search: search_substring(message),2668651,1075,153,16,0,905999124,905999124
+windows_events,20261229T172933,all files,base: search_substring(message),2668651,1077,102,16,0,905999124,905999124
+windows_events,20261229T172933,all files,search: search_word(message),2668651,1364,314,17,18,1021764638,1021764638
+windows_events,20261229T172933,all files,base: search_word(message),2668651,1124,91,16,0,905999124,905999124
+windows_events,20261229T172933,all files,base: process_name = ,2668651,163,91,16,0,26205279,26205279
+windows_events,20261229T172933,all files,base: process_name = ,2668651,160,115,16,0,26205279,26205279
+windows_events,20261229T172933,all files,base: search_word(message),2668651,1143,98,16,0,905999124,905999124
+windows_events,20261229T172933,all files,search: search_word(message),2668651,1380,298,17,18,1021764638,1021764638
+windows_events,20261229T172933,all files,base: search_substring(message),2668651,1073,95,16,0,905999124,905999124
+windows_events,20261229T172933,all files,search: search_substring(message),2668651,1115,166,16,0,905999124,905999124
+windows_events,20261229T172933,all files,fields: process_name = ,2668651,134,115,8,0,24102833,24102833
+windows_events,20261229T172933,all files,fields: search_word(process_name),2668651,228,103,8,0,24102833,24102833
+windows_events,20261229T172933,absent,base: process_name = ,0,62,121,0,0,0,0
+windows_events,20261229T172933,absent,base: search_word(message),0,1127,93,16,0,905999124,905999124
+windows_events,20261229T172933,absent,search: search_word(message),0,296,282,1,34,115765514,115765514
+windows_events,20261229T172933,absent,base: search_substring(message),0,1100,106,16,0,905999124,905999124
+windows_events,20261229T172933,absent,search: search_substring(message),0,912,257,2,52,134457086,0
+windows_events,20261229T172933,absent,fields: process_name = ,0,62,125,0,0,0,0
+windows_events,20261229T172933,absent,fields: search_word(process_name),0,215,105,8,0,24102833,24102833
+windows_events,20261229T172933,absent,fields: search_word(process_name),0,227,107,8,0,24102833,24102833
+windows_events,20261229T172933,absent,fields: process_name = ,0,51,101,0,0,0,0
+windows_events,20261229T172933,absent,search: search_substring(message),0,218,222,2,52,149270823,149270823
+windows_events,20261229T172933,absent,base: search_substring(message),0,1077,91,16,0,905999124,905999124
+windows_events,20261229T172933,absent,search: search_word(message),0,355,265,1,34,115765514,115765514
+windows_events,20261229T172933,absent,base: search_word(message),0,1084,95,16,0,905999124,905999124
+windows_events,20261229T172933,absent,base: process_name = ,0,52,89,0,0,0,0
+windows_events,20261229T172933,absent,base: process_name = ,0,51,92,0,0,0,0
+windows_events,20261229T172933,absent,base: search_word(message),0,1117,92,16,0,905999124,905999124
+windows_events,20261229T172933,absent,search: search_word(message),0,361,309,1,34,115765514,115765514
+windows_events,20261229T172933,absent,base: search_substring(message),0,1063,116,16,0,905999124,905999124
+windows_events,20261229T172933,absent,search: search_substring(message),0,205,225,2,52,149270823,149270823
+windows_events,20261229T172933,absent,fields: process_name = ,0,68,97,0,0,0,0
+windows_events,20261229T172933,absent,fields: search_word(process_name),0,211,108,8,0,24102833,24102833
+windows_events,20261229T173745,1 event,base: process_name = ,1,100,95,1,15,1736436,1736436
+windows_events,20261229T173745,1 event,base: search_word(message),1,1147,95,16,0,905999124,905999124
+windows_events,20261229T173745,1 event,search: search_word(message),1,847,342,2,33,176326150,176326150
+windows_events,20261229T173745,1 event,base: search_substring(message),1,1074,101,16,0,905999124,905999124
+windows_events,20261229T173745,1 event,search: search_substring(message),1,712,232,4,50,300710721,300710721
+windows_events,20261229T173745,1 event,fields: process_name = ,1,81,109,1,7,2995599,2995599
+windows_events,20261229T173745,1 event,fields: search_word(process_name),1,546,267,2,15,13186748,2995599
+windows_events,20261229T173745,1 event,fields: search_word(process_name),1,284,258,2,15,13380193,13380193
+windows_events,20261229T173745,1 event,fields: process_name = ,1,80,99,1,7,2995599,2995599
+windows_events,20261229T173745,1 event,search: search_substring(message),1,715,231,4,50,300710721,300710721
+windows_events,20261229T173745,1 event,base: search_substring(message),1,1089,96,16,0,905999124,905999124
+windows_events,20261229T173745,1 event,search: search_word(message),1,838,277,2,33,176326150,176326150
+windows_events,20261229T173745,1 event,base: search_word(message),1,1112,93,16,0,905999124,905999124
+windows_events,20261229T173745,1 event,base: process_name = ,1,105,99,1,15,1736436,1736436
+windows_events,20261229T173745,1 event,base: process_name = ,1,104,96,1,15,1736436,1736436
+windows_events,20261229T173745,1 event,base: search_word(message),1,1118,88,16,0,905999124,905999124
+windows_events,20261229T173745,1 event,search: search_word(message),1,847,278,2,33,176326150,176326150
+windows_events,20261229T173745,1 event,base: search_substring(message),1,1072,96,16,0,905999124,905999124
+windows_events,20261229T173745,1 event,search: search_substring(message),1,747,224,4,50,300710721,300710721
+windows_events,20261229T173745,1 event,fields: process_name = ,1,82,105,1,7,2995599,2995599
+windows_events,20261229T173745,1 event,fields: search_word(process_name),1,294,266,2,15,13380193,13380193
+windows_events,20261229T173745,4 files,base: process_name = ,16,154,99,14,2,23123466,23123466
+windows_events,20261229T173745,4 files,base: search_word(message),17,1078,94,16,0,905999124,905999124
+windows_events,20261229T173745,4 files,search: search_word(message),17,841,278,5,30,344851092,344851092
+windows_events,20261229T173745,4 files,base: search_substring(message),17,1081,92,16,0,905999124,905999124
+windows_events,20261229T173745,4 files,search: search_substring(message),17,719,229,7,47,500401410,500401410
+windows_events,20261229T173745,4 files,fields: process_name = ,16,121,133,7,1,21269341,21269341
+windows_events,20261229T173745,4 files,fields: search_word(process_name),16,309,259,3,14,17575376,17575376
+windows_events,20261229T173745,4 files,fields: search_word(process_name),16,315,249,3,14,17575376,17575376
+windows_events,20261229T173745,4 files,fields: process_name = ,16,125,105,7,1,21269341,21269341
+windows_events,20261229T173745,4 files,search: search_substring(message),17,717,268,7,47,500401410,500401410
+windows_events,20261229T173745,4 files,base: search_substring(message),17,1069,98,16,0,905999124,905999124
+windows_events,20261229T173745,4 files,search: search_word(message),17,836,274,5,30,344851092,344851092
+windows_events,20261229T173745,4 files,base: search_word(message),17,1094,86,16,0,905999124,905999124
+windows_events,20261229T173745,4 files,base: process_name = ,16,142,96,14,2,23123466,23123466
+windows_events,20261229T173745,4 files,base: process_name = ,16,150,92,14,2,23123466,23123466
+windows_events,20261229T173745,4 files,base: search_word(message),17,1117,102,16,0,905999124,905999124
+windows_events,20261229T173745,4 files,search: search_word(message),17,832,312,5,30,344851092,344851092
+windows_events,20261229T173745,4 files,base: search_substring(message),17,1016,121,16,0,905999124,905999124
+windows_events,20261229T173745,4 files,search: search_substring(message),17,758,240,7,47,500401410,500401410
+windows_events,20261229T173745,4 files,fields: process_name = ,16,120,105,7,1,21269341,21269341
+windows_events,20261229T173745,4 files,fields: search_word(process_name),16,307,273,3,14,17575376,17575376
+windows_events,20261229T173745,all files,base: process_name = ,2668651,141,95,16,0,26205279,26205279
+windows_events,20261229T173745,all files,base: search_word(message),2668651,1129,95,16,0,905999124,905999124
+windows_events,20261229T173745,all files,search: search_word(message),2668651,1363,263,17,18,1021764638,1021764638
+windows_events,20261229T173745,all files,base: search_substring(message),2668651,1128,96,16,0,905999124,905999124
+windows_events,20261229T173745,all files,search: search_substring(message),2668651,1097,159,16,0,905999124,905999124
+windows_events,20261229T173745,all files,fields: process_name = ,2668651,131,135,8,0,24102833,24102833
+windows_events,20261229T173745,all files,fields: search_word(process_name),2668651,350,260,9,8,34487427,34487427
+windows_events,20261229T173745,all files,fields: search_word(process_name),2668651,343,237,9,8,34487427,34487427
+windows_events,20261229T173745,all files,fields: process_name = ,2668651,137,104,8,0,24102833,24102833
+windows_events,20261229T173745,all files,search: search_substring(message),2668651,1080,148,16,0,905999124,905999124
+windows_events,20261229T173745,all files,base: search_substring(message),2668651,1114,95,16,0,905999124,905999124
+windows_events,20261229T173745,all files,search: search_word(message),2668651,1370,266,17,18,1021764638,1021764638
+windows_events,20261229T173745,all files,base: search_word(message),2668651,1143,89,16,0,905999124,905999124
+windows_events,20261229T173745,all files,base: process_name = ,2668651,270,93,16,0,26205279,26205279
+windows_events,20261229T173745,all files,base: process_name = ,2668651,175,100,16,0,26205279,26205279
+windows_events,20261229T173745,all files,base: search_word(message),2668651,1123,128,16,0,905999124,905999124
+windows_events,20261229T173745,all files,search: search_word(message),2668651,1417,267,17,18,1021764638,1021764638
+windows_events,20261229T173745,all files,base: search_substring(message),2668651,1051,92,16,0,905999124,905999124
+windows_events,20261229T173745,all files,search: search_substring(message),2668651,1077,193,16,0,905999124,905999124
+windows_events,20261229T173745,all files,fields: process_name = ,2668651,145,126,8,0,24102833,24102833
+windows_events,20261229T173745,all files,fields: search_word(process_name),2668651,356,274,9,8,34487427,34487427
+windows_events,20261229T173745,absent,base: process_name = ,0,56,89,0,0,0,0
+windows_events,20261229T173745,absent,base: search_word(message),0,1146,94,16,0,905999124,905999124
+windows_events,20261229T173745,absent,search: search_word(message),0,307,272,1,34,115765514,115765514
+windows_events,20261229T173745,absent,base: search_substring(message),0,1126,106,16,0,905999124,905999124
+windows_events,20261229T173745,absent,search: search_substring(message),0,201,221,2,52,149270823,149270823
+windows_events,20261229T173745,absent,fields: process_name = ,0,49,97,0,0,0,0
+windows_events,20261229T173745,absent,fields: search_word(process_name),0,168,249,1,16,10384594,10384594
+windows_events,20261229T173745,absent,fields: search_word(process_name),0,154,253,1,16,10384594,10384594
+windows_events,20261229T173745,absent,fields: process_name = ,0,51,96,0,0,0,0
+windows_events,20261229T173745,absent,search: search_substring(message),0,204,249,2,52,149270823,149270823
+windows_events,20261229T173745,absent,base: search_substring(message),0,1097,89,16,0,905999124,905999124
+windows_events,20261229T173745,absent,search: search_word(message),0,311,283,1,34,115765514,115765514
+windows_events,20261229T173745,absent,base: search_word(message),0,1103,96,16,0,905999124,905999124
+windows_events,20261229T173745,absent,base: process_name = ,0,50,91,0,0,0,0
+windows_events,20261229T173745,absent,base: process_name = ,0,51,89,0,0,0,0
+windows_events,20261229T173745,absent,base: search_word(message),0,1147,124,16,0,905999124,905999124
+windows_events,20261229T173745,absent,search: search_word(message),0,294,275,1,34,115765514,115765514
+windows_events,20261229T173745,absent,base: search_substring(message),0,1041,91,16,0,905999124,905999124
+windows_events,20261229T173745,absent,search: search_substring(message),0,217,221,2,52,149270823,149270823
+windows_events,20261229T173745,absent,fields: process_name = ,0,59,107,0,0,0,0
+windows_events,20261229T173745,absent,fields: search_word(process_name),0,158,255,1,16,10384594,10384594
+windows_events,20261229T182856,1 event,base: process_name = ,1,106,130,1,15,1736436,1736436
+windows_events,20261229T182856,1 event,base: search_word(message),1,1191,106,16,0,905999124,905999124
+windows_events,20261229T182856,1 event,search: search_word(message),1,882,452,2,33,176326150,176326150
+windows_events,20261229T182856,1 event,base: search_substring(message),1,1108,89,16,0,905999124,905999124
+windows_events,20261229T182856,1 event,search: search_substring(message),1,730,212,4,50,300710721,300710721
+windows_events,20261229T182856,1 event,fields: process_name = ,1,98,220,1,7,2995599,2995599
+windows_events,20261229T182856,1 event,fields: search_word(process_name),1,307,299,2,15,13380193,13380193
+windows_events,20261229T182856,1 event,fields: search_word(process_name),1,278,241,2,15,13380193,13380193
+windows_events,20261229T182856,1 event,fields: process_name = ,1,76,103,1,7,2995599,2995599
+windows_events,20261229T182856,1 event,search: search_substring(message),1,705,217,4,50,300710721,300710721
+windows_events,20261229T182856,1 event,base: search_substring(message),1,1073,92,16,0,905999124,905999124
+windows_events,20261229T182856,1 event,search: search_word(message),1,828,283,2,33,176326150,176326150
+windows_events,20261229T182856,1 event,base: search_word(message),1,1107,100,16,0,905999124,905999124
+windows_events,20261229T182856,1 event,base: process_name = ,1,103,87,1,15,1736436,1736436
+windows_events,20261229T182856,1 event,base: process_name = ,1,105,119,1,15,1736436,1736436
+windows_events,20261229T182856,1 event,base: search_word(message),1,1124,86,16,0,905999124,905999124
+windows_events,20261229T182856,1 event,search: search_word(message),1,826,274,2,33,176326150,176326150
+windows_events,20261229T182856,1 event,base: search_substring(message),1,1070,90,16,0,905999124,905999124
+windows_events,20261229T182856,1 event,search: search_substring(message),1,720,217,4,50,300710721,300710721
+windows_events,20261229T182856,1 event,fields: process_name = ,1,76,111,1,7,2995599,2995599
+windows_events,20261229T182856,1 event,fields: search_word(process_name),1,294,241,2,15,13380193,13380193
+windows_events,20261229T182856,4 files,base: process_name = ,16,124,92,14,2,23123466,23123466
+windows_events,20261229T182856,4 files,base: search_word(message),17,1140,87,16,0,905999124,905999124
+windows_events,20261229T182856,4 files,search: search_word(message),17,871,294,5,30,344851092,344851092
+windows_events,20261229T182856,4 files,base: search_substring(message),17,1081,99,16,0,905999124,905999124
+windows_events,20261229T182856,4 files,search: search_substring(message),17,738,212,7,47,500401410,500401410
+windows_events,20261229T182856,4 files,fields: process_name = ,16,137,108,7,1,21269341,21269341
+windows_events,20261229T182856,4 files,fields: search_word(process_name),16,312,244,3,14,17575376,17575376
+windows_events,20261229T182856,4 files,fields: search_word(process_name),16,309,243,3,14,17575376,17575376
+windows_events,20261229T182856,4 files,fields: process_name = ,16,125,111,7,1,21269341,21269341
+windows_events,20261229T182856,4 files,search: search_substring(message),17,744,210,7,47,500401410,500401410
+windows_events,20261229T182856,4 files,base: search_substring(message),17,1095,90,16,0,905999124,905999124
+windows_events,20261229T182856,4 files,search: search_word(message),17,833,250,5,30,344851092,344851092
+windows_events,20261229T182856,4 files,base: search_word(message),17,1094,89,16,0,905999124,905999124
+windows_events,20261229T182856,4 files,base: process_name = ,16,119,94,14,2,23123466,23123466
+windows_events,20261229T182856,4 files,base: process_name = ,16,130,89,14,2,23123466,23123466
+windows_events,20261229T182856,4 files,base: search_word(message),17,1106,86,16,0,905999124,905999124
+windows_events,20261229T182856,4 files,search: search_word(message),17,838,259,5,30,344851092,344851092
+windows_events,20261229T182856,4 files,base: search_substring(message),17,1073,95,16,0,905999124,905999124
+windows_events,20261229T182856,4 files,search: search_substring(message),17,712,202,7,47,500401410,500401410
+windows_events,20261229T182856,4 files,fields: process_name = ,16,143,108,7,1,21269341,21269341
+windows_events,20261229T182856,4 files,fields: search_word(process_name),16,471,249,3,14,17575376,17575376
+windows_events,20261229T182856,all files,base: process_name = ,2668651,147,99,16,0,26205279,26205279
+windows_events,20261229T182856,all files,base: search_word(message),2668651,1100,88,16,0,905999124,905999124
+windows_events,20261229T182856,all files,search: search_word(message),2668651,1487,301,17,18,1021764638,1021764638
+windows_events,20261229T182856,all files,base: search_substring(message),2668651,1052,93,16,0,905999124,905999124
+windows_events,20261229T182856,all files,search: search_substring(message),2668651,1100,157,16,0,905999124,905999124
+windows_events,20261229T182856,all files,fields: process_name = ,2668651,128,109,8,0,24102833,24102833
+windows_events,20261229T182856,all files,fields: search_word(process_name),2668651,338,228,9,8,34487427,34487427
+windows_events,20261229T182856,all files,fields: search_word(process_name),2668651,336,227,9,8,34487427,34487427
+windows_events,20261229T182856,all files,fields: process_name = ,2668651,133,109,8,0,24102833,24102833
+windows_events,20261229T182856,all files,search: search_substring(message),2668651,1085,157,16,0,905999124,905999124
+windows_events,20261229T182856,all files,base: search_substring(message),2668651,1076,88,16,0,905999124,905999124
+windows_events,20261229T182856,all files,search: search_word(message),2668651,1394,254,17,18,1021764638,1021764638
+windows_events,20261229T182856,all files,base: search_word(message),2668651,1104,84,16,0,905999124,905999124
+windows_events,20261229T182856,all files,base: process_name = ,2668651,150,116,16,0,26205279,26205279
+windows_events,20261229T182856,all files,base: process_name = ,2668651,157,90,16,0,26205279,26205279
+windows_events,20261229T182856,all files,base: search_word(message),2668651,1152,89,16,0,905999124,905999124
+windows_events,20261229T182856,all files,search: search_word(message),2668651,1381,282,17,18,1021764638,1021764638
+windows_events,20261229T182856,all files,base: search_substring(message),2668651,1045,90,16,0,905999124,905999124
+windows_events,20261229T182856,all files,search: search_substring(message),2668651,1092,197,16,0,905999124,905999124
+windows_events,20261229T182856,all files,fields: process_name = ,2668651,141,120,8,0,24102833,24102833
+windows_events,20261229T182856,all files,fields: search_word(process_name),2668651,342,226,9,8,34487427,34487427
+windows_events,20261229T182856,absent,base: process_name = ,0,62,107,0,0,0,0
+windows_events,20261229T182856,absent,base: search_word(message),0,1104,99,16,0,905999124,905999124
+windows_events,20261229T182856,absent,search: search_word(message),0,286,332,1,34,115765514,115765514
+windows_events,20261229T182856,absent,base: search_substring(message),0,1052,104,16,0,905999124,905999124
+windows_events,20261229T182856,absent,search: search_substring(message),0,225,212,2,52,149270823,149270823
+windows_events,20261229T182856,absent,fields: process_name = ,0,54,103,0,0,0,0
+windows_events,20261229T182856,absent,fields: search_word(process_name),0,158,267,1,16,10384594,10384594
+windows_events,20261229T182856,absent,fields: search_word(process_name),0,151,233,1,16,10384594,10384594
+windows_events,20261229T182856,absent,fields: process_name = ,0,50,103,0,0,0,0
+windows_events,20261229T182856,absent,search: search_substring(message),0,210,215,2,52,149270823,149270823
+windows_events,20261229T182856,absent,base: search_substring(message),0,1093,87,16,0,905999124,905999124
+windows_events,20261229T182856,absent,search: search_word(message),0,299,270,1,34,115765514,115765514
+windows_events,20261229T182856,absent,base: search_word(message),0,1156,91,16,0,905999124,905999124
+windows_events,20261229T182856,absent,base: process_name = ,0,50,85,0,0,0,0
+windows_events,20261229T182856,absent,base: process_name = ,0,46,82,0,0,0,0
+windows_events,20261229T182856,absent,base: search_word(message),0,1155,89,16,0,905999124,905999124
+windows_events,20261229T182856,absent,search: search_word(message),0,289,275,1,34,115765514,115765514
+windows_events,20261229T182856,absent,base: search_substring(message),0,1067,112,16,0,905999124,905999124
+windows_events,20261229T182856,absent,search: search_substring(message),0,197,207,2,52,149270823,149270823
+windows_events,20261229T182856,absent,fields: process_name = ,0,47,158,0,0,0,0
+windows_events,20261229T182856,absent,fields: search_word(process_name),0,177,271,1,16,10384594,10384594
+ip_lookup,20261229T171949,scattered IOC,1. entity lookup,10,386,107,1,0,31029021,6949420
+ip_lookup,20261229T171949,scattered IOC,"2. deep dive, 10 days",10,1276,233,30,34,3392109237,3376836893
+ip_lookup,20261229T171949,scattered IOC,"full search, so_base",10,2246,105,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,scattered IOC,"full search, so_search",10,3514,1026,40,155,2580352605,2097152
+ip_lookup,20261229T171949,one-day IOC,1. entity lookup,50,106,111,1,0,31271766,31271766
+ip_lookup,20261229T171949,one-day IOC,"2. deep dive, 1 days",50,451,150,3,61,334027346,334027346
+ip_lookup,20261229T171949,one-day IOC,"full search, so_base",50,2129,100,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,one-day IOC,"full search, so_search",50,966,305,31,164,1582868856,1582868856
+ip_lookup,20261229T171949,absent IOC,1. entity lookup,0,103,139,1,0,31271766,31271766
+ip_lookup,20261229T171949,absent IOC,"full search, so_base",0,2149,99,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,absent IOC,"full search, so_search",0,570,287,30,165,1469749803,1469749803
+ip_lookup,20261229T171949,absent IOC,"full search, so_search",0,599,309,30,165,1469749803,1469749803
+ip_lookup,20261229T171949,absent IOC,"full search, so_base",0,1960,165,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,absent IOC,1. entity lookup,0,103,132,1,0,31271766,31271766
+ip_lookup,20261229T171949,one-day IOC,"full search, so_search",50,950,290,31,164,1582868856,1582868856
+ip_lookup,20261229T171949,one-day IOC,"full search, so_base",50,1988,105,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,one-day IOC,"2. deep dive, 1 days",50,461,130,3,61,334027346,334027346
+ip_lookup,20261229T171949,one-day IOC,1. entity lookup,50,108,122,1,0,31271766,31271766
+ip_lookup,20261229T171949,scattered IOC,"full search, so_search",10,1008,301,40,155,2591181092,2591181092
+ip_lookup,20261229T171949,scattered IOC,"full search, so_base",10,2048,110,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,scattered IOC,"2. deep dive, 10 days",10,1241,158,30,34,3392109793,3392109793
+ip_lookup,20261229T171949,scattered IOC,1. entity lookup,10,112,105,1,0,31271766,31271766
+ip_lookup,20261229T171949,scattered IOC,1. entity lookup,10,116,105,1,0,31271766,31271766
+ip_lookup,20261229T171949,scattered IOC,"2. deep dive, 10 days",10,1212,150,30,34,3392109793,3392109793
+ip_lookup,20261229T171949,scattered IOC,"full search, so_base",10,2173,102,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,scattered IOC,"full search, so_search",10,960,309,40,155,2591181092,2591181092
+ip_lookup,20261229T171949,one-day IOC,1. entity lookup,50,107,104,1,0,31271766,31271766
+ip_lookup,20261229T171949,one-day IOC,"2. deep dive, 1 days",50,448,110,3,61,334027346,334027346
+ip_lookup,20261229T171949,one-day IOC,"full search, so_base",50,2165,97,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,one-day IOC,"full search, so_search",50,956,349,31,164,1582868856,1582868856
+ip_lookup,20261229T171949,absent IOC,1. entity lookup,0,137,115,1,0,31271766,31271766
+ip_lookup,20261229T171949,absent IOC,"full search, so_base",0,2275,119,64,0,7122575039,7122575039
+ip_lookup,20261229T171949,absent IOC,"full search, so_search",0,563,305,30,165,1469749803,1469749803
+mixed_logs,20261229T142628,ip_substring,base,1010,2454,152,64,0,6348319304,5838977369
+mixed_logs,20261229T142628,ip_substring,search,1010,2201,136,64,0,6348329870,6130811546
+mixed_logs,20261229T142628,ip_word,base,10,2294,102,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_word,search,10,2318,127,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_search_ip,base,10,3921,110,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_search_ip,search,10,3859,188,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_substring_and_search_ip,base,10,2238,154,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_substring_and_search_ip,search,10,2057,159,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_like,base,1010,1929,127,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_like,search,1010,1917,121,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_rlike,base,10,6771,113,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_rlike,search,10,6698,167,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_cidr,base,1010,3741,135,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_cidr,search,1010,3771,146,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_burst,base,50,2170,127,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_burst,search,50,2171,188,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_absent,base,0,2199,115,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_absent,search,0,2389,123,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ip_last_week,base,2,820,108,16,48,1730356908,1532300002
+mixed_logs,20261229T142628,ip_last_week,search,2,887,131,16,48,1730356908,1532300002
+mixed_logs,20261229T142628,hash_substring,base,5,2067,96,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,hash_substring,search,5,2126,122,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,cmd_insensitive,base,100,2163,105,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,cmd_insensitive,search,100,2107,123,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,short_substring,base,959224,2195,105,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,short_substring,search,959224,2116,123,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,short_word,base,807087,2244,136,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,short_word,search,807087,2306,128,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,common_term,base,13333561,2174,156,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,common_term,search,13333561,2183,123,64,0,6348337746,6348337746
+mixed_logs,20261229T142628,ioc_list_50_or,base,60,23296,144,64,0,6348315712,5738186574
+mixed_logs,20261229T142628,ioc_list_50_or,search,60,26511,196,64,0,6348322028,5912833563
+mixed_logs,20261229T143852,ip_substring,base,1010,2152,128,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring,search,1010,2105,324,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring,search,1010,2056,173,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring,base,1010,2101,125,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring,base,1010,2115,108,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring,search,1010,2082,173,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_word,base,10,2263,137,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_word,search,10,2770,583,40,155,2451789714,995449438
+mixed_logs,20261229T143852,ip_word,search,10,1284,289,40,155,2463364233,2463364233
+mixed_logs,20261229T143852,ip_word,base,10,2239,109,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_word,base,10,2255,102,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_word,search,10,1254,389,40,155,2463364233,2463364233
+mixed_logs,20261229T143852,ip_search_ip,base,10,3697,104,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_search_ip,search,10,3878,123,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_search_ip,search,10,3833,166,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_search_ip,base,10,3908,135,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_search_ip,base,10,3762,138,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_search_ip,search,10,3827,125,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring_and_search_ip,base,10,2157,131,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring_and_search_ip,search,10,2035,196,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring_and_search_ip,search,10,2188,213,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring_and_search_ip,base,10,2085,162,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring_and_search_ip,base,10,2068,102,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_substring_and_search_ip,search,10,2122,177,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_like,base,1010,1909,96,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_like,search,1010,1924,162,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_like,search,1010,1991,176,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_like,base,1010,1946,103,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_like,base,1010,1895,100,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_like,search,1010,1894,189,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_rlike,base,10,6579,99,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_rlike,search,10,6597,160,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_rlike,search,10,6511,169,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_rlike,base,10,6445,132,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_rlike,base,10,6558,134,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_rlike,search,10,6527,146,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_cidr,base,1010,3828,155,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_cidr,search,1010,3767,157,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_cidr,search,1010,3975,119,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_cidr,base,1010,3788,129,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_cidr,base,1010,3825,125,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_cidr,search,1010,3800,162,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_burst,base,50,2300,136,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_burst,search,50,919,356,31,164,1569902780,1569902780
+mixed_logs,20261229T143852,ip_burst,search,50,929,276,31,164,1569902780,1569902780
+mixed_logs,20261229T143852,ip_burst,base,50,2280,141,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_burst,base,50,2154,106,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_burst,search,50,923,320,31,164,1569902780,1569902780
+mixed_logs,20261229T143852,ip_absent,base,0,2223,98,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_absent,search,0,533,279,30,165,1469749803,1469749803
+mixed_logs,20261229T143852,ip_absent,search,0,531,272,30,165,1469749803,1469749803
+mixed_logs,20261229T143852,ip_absent,base,0,2209,95,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_absent,base,0,2184,102,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ip_absent,search,0,554,297,30,165,1469749803,1469749803
+mixed_logs,20261229T143852,ip_last_week,base,2,551,109,16,48,1730363962,1730363962
+mixed_logs,20261229T143852,ip_last_week,search,2,1347,299,9,186,670700425,506787855
+mixed_logs,20261229T143852,ip_last_week,search,2,788,305,9,186,674953224,674953224
+mixed_logs,20261229T143852,ip_last_week,base,2,572,104,16,48,1730363962,1730363962
+mixed_logs,20261229T143852,ip_last_week,base,2,611,101,16,48,1730363962,1730363962
+mixed_logs,20261229T143852,ip_last_week,search,2,762,283,9,186,674953224,674953224
+mixed_logs,20261229T143852,hash_substring,base,5,2162,96,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,hash_substring,search,5,2226,172,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,hash_substring,search,5,2136,159,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,hash_substring,base,5,2148,96,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,hash_substring,base,5,2206,138,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,hash_substring,search,5,2222,176,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,cmd_insensitive,base,100,2246,128,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,cmd_insensitive,search,100,2257,160,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,cmd_insensitive,search,100,2223,177,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,cmd_insensitive,base,100,2150,93,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,cmd_insensitive,base,100,2238,94,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,cmd_insensitive,search,100,2120,176,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_substring,base,959224,2143,139,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_substring,search,959224,2140,173,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_substring,search,959224,2192,187,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_substring,base,959224,2168,137,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_substring,base,959224,2176,95,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_substring,search,959224,2038,166,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_word,base,807087,2349,106,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_word,search,807087,2407,273,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_word,search,807087,2287,244,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_word,base,807087,2237,97,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_word,base,807087,2283,103,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,short_word,search,807087,2280,242,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,common_term,base,13333561,2252,100,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,common_term,search,13333561,2064,156,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,common_term,search,13333561,2203,164,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,common_term,base,13333561,2146,170,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,common_term,base,13333561,2229,98,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,common_term,search,13333561,2115,157,64,0,6348337746,6348337746
+mixed_logs,20261229T143852,ioc_list_50_or,base,60,24976,155,64,0,6348331094,6163914452
+mixed_logs,20261229T143852,ioc_list_50_or,search,60,24302,2851,64,0,6348321390,5896046680
+mixed_logs,20261229T143852,ioc_list_50_or,search,60,24479,2876,64,0,6348322918,5937335025
+mixed_logs,20261229T143852,ioc_list_50_or,base,60,22379,214,64,0,6348333398,6228196493
+mixed_logs,20261229T143852,ioc_list_50_or,base,60,22446,192,64,0,6348333614,6234238421
+mixed_logs,20261229T143852,ioc_list_50_or,search,60,25448,3158,64,0,6348331166,6166120834
+mixed_logs,20261229T183327,ip_substring,base,1010,1983,85,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring,search,1010,2011,157,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring,search,1010,1989,199,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring,base,1010,2045,85,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring,base,1010,2047,92,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring,search,1010,2000,160,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring,search,1010,2002,218,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring,base,1010,1940,108,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring,base,1010,2048,120,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring,search,1010,2139,159,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_word,base,10,2153,92,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_word,search,10,938,487,41,156,2463366110,2463366110
+mixed_logs,20261229T183327,ip_word,search,10,947,370,41,156,2463366110,2463366110
+mixed_logs,20261229T183327,ip_word,base,10,2245,87,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_word,base,10,2067,105,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_word,search,10,943,416,41,156,2463366110,2463366110
+mixed_logs,20261229T183327,ip_word,search,10,967,366,41,156,2463366110,2463366110
+mixed_logs,20261229T183327,ip_word,base,10,2183,104,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_word,base,10,2157,100,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_word,search,10,946,513,41,156,2463366110,2463366110
+mixed_logs,20261229T183327,ip_search_ip,base,10,3776,86,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_search_ip,search,10,3769,110,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_search_ip,search,10,3634,107,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_search_ip,base,10,3768,205,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_search_ip,base,10,3541,148,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_search_ip,search,10,3825,209,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_search_ip,search,10,3696,167,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_search_ip,base,10,3394,119,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_search_ip,base,10,3643,94,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_search_ip,search,10,3687,117,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring_and_search_ip,base,10,2001,96,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring_and_search_ip,search,10,1987,160,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring_and_search_ip,search,10,1951,155,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring_and_search_ip,base,10,1910,100,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring_and_search_ip,base,10,2027,92,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring_and_search_ip,search,10,1975,153,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring_and_search_ip,search,10,1868,159,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_substring_and_search_ip,base,10,2069,89,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring_and_search_ip,base,10,1971,97,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_substring_and_search_ip,search,10,2054,164,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_like,base,1010,1856,101,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_like,search,1010,1740,154,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_like,search,1010,1845,167,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_like,base,1010,1721,92,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_like,base,1010,1868,90,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_like,search,1010,1834,207,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_like,search,1010,1855,183,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_like,base,1010,1730,123,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_like,base,1010,1831,123,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_like,search,1010,1853,189,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_rlike,base,10,6605,127,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_rlike,search,10,6585,157,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_rlike,search,10,6664,166,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_rlike,base,10,6633,120,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_rlike,base,10,6634,125,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_rlike,search,10,6071,140,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_rlike,search,10,6417,136,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_rlike,base,10,6031,119,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_rlike,base,10,6160,125,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_rlike,search,10,6146,162,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_cidr,base,1010,3756,147,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_cidr,search,1010,3885,143,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_cidr,search,1010,3536,141,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_cidr,base,1010,3561,99,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_cidr,base,1010,3485,101,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_cidr,search,1010,3794,117,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_cidr,search,1010,3778,157,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_cidr,base,1010,3336,95,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_cidr,base,1010,3634,92,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_cidr,search,1010,3456,136,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ip_burst,base,50,2168,103,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_burst,search,50,883,509,32,165,1569904657,1569904657
+mixed_logs,20261229T183327,ip_burst,search,50,881,384,32,165,1569904657,1569904657
+mixed_logs,20261229T183327,ip_burst,base,50,2124,85,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_burst,base,50,2108,89,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_burst,search,50,913,459,32,165,1569904657,1569904657
+mixed_logs,20261229T183327,ip_burst,search,50,934,371,32,165,1569904657,1569904657
+mixed_logs,20261229T183327,ip_burst,base,50,2229,99,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_burst,base,50,2166,87,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_burst,search,50,908,388,32,165,1569904657,1569904657
+mixed_logs,20261229T183327,ip_absent,base,0,2061,89,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_absent,search,0,576,366,31,166,1469751680,1469751680
+mixed_logs,20261229T183327,ip_absent,search,0,552,363,31,166,1469751680,1469751680
+mixed_logs,20261229T183327,ip_absent,base,0,2170,109,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_absent,base,0,2143,85,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_absent,search,0,552,414,31,166,1469751680,1469751680
+mixed_logs,20261229T183327,ip_absent,search,0,603,370,31,166,1469751680,1469751680
+mixed_logs,20261229T183327,ip_absent,base,0,2238,93,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_absent,base,0,2099,116,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,ip_absent,search,0,557,413,31,166,1469751680,1469751680
+mixed_logs,20261229T183327,ip_last_week,base,2,1043,124,16,48,1730363600,1720079405
+mixed_logs,20261229T183327,ip_last_week,search,2,1302,405,10,187,670702302,506789732
+mixed_logs,20261229T183327,ip_last_week,search,2,709,425,10,187,674955101,674955101
+mixed_logs,20261229T183327,ip_last_week,base,2,813,99,16,48,1730363962,1730363962
+mixed_logs,20261229T183327,ip_last_week,base,2,798,91,16,48,1730363962,1730363962
+mixed_logs,20261229T183327,ip_last_week,search,2,697,376,10,187,674955101,674955101
+mixed_logs,20261229T183327,ip_last_week,search,2,712,430,10,187,674955101,674955101
+mixed_logs,20261229T183327,ip_last_week,base,2,797,87,16,48,1730363962,1730363962
+mixed_logs,20261229T183327,ip_last_week,base,2,806,90,16,48,1730363962,1730363962
+mixed_logs,20261229T183327,ip_last_week,search,2,712,384,10,187,674955101,674955101
+mixed_logs,20261229T183327,hash_substring,base,5,2046,90,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,hash_substring,search,5,2013,154,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,hash_substring,search,5,1894,164,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,hash_substring,base,5,2063,102,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,hash_substring,base,5,1992,87,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,hash_substring,search,5,1909,163,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,hash_substring,search,5,2116,168,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,hash_substring,base,5,2034,93,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,hash_substring,base,5,2027,121,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,hash_substring,search,5,2144,193,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,cmd_insensitive,base,100,2076,118,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,cmd_insensitive,search,100,2079,148,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,cmd_insensitive,search,100,2124,164,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,cmd_insensitive,base,100,2099,100,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,cmd_insensitive,base,100,1957,88,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,cmd_insensitive,search,100,1946,143,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,cmd_insensitive,search,100,2017,157,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,cmd_insensitive,base,100,2099,105,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,cmd_insensitive,base,100,2019,84,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,cmd_insensitive,search,100,2072,161,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_substring,base,959224,2104,108,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_substring,search,959224,1878,141,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_substring,search,959224,2001,150,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_substring,base,959224,2001,111,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_substring,base,959224,1939,103,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_substring,search,959224,1966,138,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_substring,search,959224,1975,178,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_substring,base,959224,1919,118,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_substring,base,959224,2047,84,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_substring,search,959224,1927,161,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_word,base,807087,2006,130,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_word,search,807087,2161,229,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_word,search,807087,2054,235,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_word,base,807087,2058,83,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_word,base,807087,2045,116,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_word,search,807087,2126,244,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_word,search,807087,2104,185,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,short_word,base,807087,2228,111,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_word,base,807087,2027,99,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,short_word,search,807087,2196,242,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,common_term,base,13333561,2105,84,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,common_term,search,13333561,1996,148,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,common_term,search,13333561,2036,194,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,common_term,base,13333561,2002,106,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,common_term,base,13333561,2048,119,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,common_term,search,13333561,2076,149,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,common_term,search,13333561,2084,166,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,common_term,base,13333561,2070,110,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,common_term,base,13333561,1966,119,64,0,6348337746,6348337746
+mixed_logs,20261229T183327,common_term,search,13333561,2175,161,65,0,6348339623,6348339623
+mixed_logs,20261229T183327,ioc_list_50_or,base,60,25559,139,64,0,6348329990,6133354755
+mixed_logs,20261229T183327,ioc_list_50_or,search,60,24637,2699,65,0,6348319149,5781833350
+mixed_logs,20261229T183327,ioc_list_50_or,search,60,25441,2553,65,0,6348319835,5800614304
+mixed_logs,20261229T183327,ioc_list_50_or,base,60,25206,180,64,0,6348330302,6142055957
+mixed_logs,20261229T183327,ioc_list_50_or,base,60,24588,163,64,0,6348334060,6246069896
+mixed_logs,20261229T183327,ioc_list_50_or,search,60,22792,2501,65,0,6348333427,6176841720
+mixed_logs,20261229T183327,ioc_list_50_or,search,60,23724,2329,65,0,6348332983,6164552739
+mixed_logs,20261229T183327,ioc_list_50_or,base,60,24556,173,64,0,6348333760,6237981662
+mixed_logs,20261229T183327,ioc_list_50_or,base,60,23749,219,64,0,6348334468,6257624029
+mixed_logs,20261229T183327,ioc_list_50_or,search,60,22489,2438,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,"UUID, search_word",no index,1,1455,97,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"UUID, search_word",index,1,1839,345,31,127,1932340795,1167944151
+documented_patterns,20261229T174815,docs: LIKE with two literals,no index,5,1172,125,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,docs: LIKE with two literals,index,5,1189,158,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"docs: UUID, search_substring",no index,1,1380,143,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"docs: UUID, search_substring",index,1,2952,233,33,147,3107828623,49671606
+documented_patterns,20261229T174815,"docs: two words, search_word",no index,5,1496,138,64,0,2634054616,2600200790
+documented_patterns,20261229T174815,"docs: two words, search_word",index,5,809,279,35,123,2169566937,2169566937
+documented_patterns,20261229T174815,regex + search_word,no index,5,20843,100,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,regex + search_word,index,5,4318,358,35,123,2169566937,2169566937
+documented_patterns,20261229T174815,regex only,no index,5,18409,149,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,regex only,index,5,20853,157,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,one time window: ILIKE,no index,50,2472,194,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: ILIKE,index,50,4814,327,65,0,6348146245,993354163
+documented_patterns,20261229T174815,one time window: LIKE,no index,50,1745,132,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: LIKE,index,50,1782,186,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,one time window: search_substring,no index,50,2039,97,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: search_substring,index,50,1957,162,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,one time window: search_word,no index,50,2175,89,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: search_word,index,50,1017,476,32,165,1569904657,1569904657
+documented_patterns,20261229T174815,one time window: search_word,index,50,915,436,32,165,1569904657,1569904657
+documented_patterns,20261229T174815,one time window: search_word,no index,50,1963,96,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: search_substring,index,50,1821,163,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,one time window: search_substring,no index,50,1970,89,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: LIKE,index,50,1708,168,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,one time window: LIKE,no index,50,1849,90,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: ILIKE,index,50,2329,156,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,one time window: ILIKE,no index,50,2366,92,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,regex only,index,5,22070,106,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,regex only,no index,5,19758,168,64,0,2634048718,2543381851
+documented_patterns,20261229T174815,regex + search_word,index,5,4292,375,35,123,2169566937,2169566937
+documented_patterns,20261229T174815,regex + search_word,no index,5,20060,129,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"docs: two words, search_word",index,5,822,306,35,123,2169566937,2169566937
+documented_patterns,20261229T174815,"docs: two words, search_word",no index,5,1380,106,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"docs: UUID, search_substring",index,1,540,211,33,147,3613719133,3613719133
+documented_patterns,20261229T174815,"docs: UUID, search_substring",no index,1,1346,92,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,docs: LIKE with two literals,index,5,1145,154,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,docs: LIKE with two literals,no index,5,1283,94,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"UUID, search_word",index,1,781,253,31,127,2012722464,2012722464
+documented_patterns,20261229T174815,"UUID, search_word",no index,1,1455,92,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"UUID, search_word",no index,1,1428,103,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"UUID, search_word",index,1,811,276,31,127,2012722464,2012722464
+documented_patterns,20261229T174815,docs: LIKE with two literals,no index,5,1165,91,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,docs: LIKE with two literals,index,5,1269,176,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"docs: UUID, search_substring",no index,1,1342,104,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"docs: UUID, search_substring",index,1,545,213,33,147,3613719133,3613719133
+documented_patterns,20261229T174815,"docs: two words, search_word",no index,5,1405,90,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,"docs: two words, search_word",index,5,759,276,35,123,2169566937,2169566937
+documented_patterns,20261229T174815,regex + search_word,no index,5,21974,98,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,regex + search_word,index,5,4231,351,35,123,2169566937,2169566937
+documented_patterns,20261229T174815,regex only,no index,5,21990,121,64,0,2634058659,2634058659
+documented_patterns,20261229T174815,regex only,index,5,16034,136,64,0,2634048879,2541791069
+documented_patterns,20261229T174815,one time window: ILIKE,no index,50,2568,161,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: ILIKE,index,50,2475,190,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,one time window: LIKE,no index,50,1850,100,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: LIKE,index,50,1830,174,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,one time window: search_substring,no index,50,2071,92,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: search_substring,index,50,2092,225,65,0,6348339623,6348339623
+documented_patterns,20261229T174815,one time window: search_word,no index,50,2141,103,64,0,6348337746,6348337746
+documented_patterns,20261229T174815,one time window: search_word,index,50,938,465,32,165,1569904657,1569904657
+documented_patterns,20261229T182740,"UUID, search_word",no index,1,1442,94,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"UUID, search_word",index,1,844,288,31,127,2012722464,2012722464
+documented_patterns,20261229T182740,docs: LIKE with two literals,no index,5,1164,88,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,docs: LIKE with two literals,index,5,1247,150,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"docs: UUID, search_substring",no index,1,1390,84,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"docs: UUID, search_substring",index,1,603,220,33,147,3613719133,3613719133
+documented_patterns,20261229T182740,"docs: two words, search_word",no index,5,1426,85,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"docs: two words, search_word",index,5,748,276,35,123,2169566937,2169566937
+documented_patterns,20261229T182740,regex + search_word,no index,5,18732,100,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,regex + search_word,index,5,4269,339,35,123,2169566937,2169566937
+documented_patterns,20261229T182740,regex only,no index,5,16267,115,64,0,2634048879,2541791069
+documented_patterns,20261229T182740,regex only,index,5,21240,145,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,one time window: ILIKE,no index,50,4398,209,64,0,6348317824,5799105249
+documented_patterns,20261229T182740,one time window: ILIKE,index,50,3771,234,65,0,6348301485,5295534232
+documented_patterns,20261229T182740,one time window: LIKE,no index,50,2249,123,64,0,6348294678,5158228845
+documented_patterns,20261229T182740,one time window: LIKE,index,50,2037,165,65,0,6348339623,6348339623
+documented_patterns,20261229T182740,one time window: search_substring,no index,50,2171,109,64,0,6348331118,6165432695
+documented_patterns,20261229T182740,one time window: search_substring,index,50,1977,204,65,0,6348339623,6348339623
+documented_patterns,20261229T182740,one time window: search_word,no index,50,2148,110,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,one time window: search_word,index,50,1208,576,32,165,1569904657,1569904657
+documented_patterns,20261229T182740,one time window: search_word,index,50,1246,427,32,165,1541485723,1468890741
+documented_patterns,20261229T182740,one time window: search_word,no index,50,2161,99,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,one time window: search_substring,index,50,2105,191,65,0,6348339623,6348339623
+documented_patterns,20261229T182740,one time window: search_substring,no index,50,1946,125,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,one time window: LIKE,index,50,2003,200,65,0,6348339623,6348339623
+documented_patterns,20261229T182740,one time window: LIKE,no index,50,1764,98,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,one time window: ILIKE,index,50,2575,155,65,0,6348339623,6348339623
+documented_patterns,20261229T182740,one time window: ILIKE,no index,50,2518,99,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,regex only,index,5,19975,126,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,regex only,no index,5,19998,148,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,regex + search_word,index,5,4225,321,35,123,2169566937,2169566937
+documented_patterns,20261229T182740,regex + search_word,no index,5,20060,188,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"docs: two words, search_word",index,5,808,322,35,123,2169566937,2169566937
+documented_patterns,20261229T182740,"docs: two words, search_word",no index,5,1467,90,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"docs: UUID, search_substring",index,1,627,231,33,147,3613719133,3613719133
+documented_patterns,20261229T182740,"docs: UUID, search_substring",no index,1,1375,89,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,docs: LIKE with two literals,index,5,1215,147,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,docs: LIKE with two literals,no index,5,1173,113,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"UUID, search_word",index,1,889,265,31,127,2012722464,2012722464
+documented_patterns,20261229T182740,"UUID, search_word",no index,1,1590,86,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"UUID, search_word",no index,1,1477,87,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"UUID, search_word",index,1,846,297,31,127,2012722464,2012722464
+documented_patterns,20261229T182740,docs: LIKE with two literals,no index,5,1228,92,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,docs: LIKE with two literals,index,5,1168,162,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"docs: UUID, search_substring",no index,1,1337,101,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"docs: UUID, search_substring",index,1,542,213,33,147,3613719133,3613719133
+documented_patterns,20261229T182740,"docs: two words, search_word",no index,5,1559,87,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,"docs: two words, search_word",index,5,781,255,35,123,2169566937,2169566937
+documented_patterns,20261229T182740,regex + search_word,no index,5,21938,86,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,regex + search_word,index,5,4218,318,35,123,2169566937,2169566937
+documented_patterns,20261229T182740,regex only,no index,5,20831,120,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,regex only,index,5,22145,180,64,0,2634058659,2634058659
+documented_patterns,20261229T182740,one time window: ILIKE,no index,50,2467,154,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,one time window: ILIKE,index,50,2555,176,65,0,6348339623,6348339623
+documented_patterns,20261229T182740,one time window: LIKE,no index,50,1828,90,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,one time window: LIKE,index,50,1653,161,65,0,6348339623,6348339623
+documented_patterns,20261229T182740,one time window: search_substring,no index,50,1968,95,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,one time window: search_substring,index,50,2072,143,65,0,6348339623,6348339623
+documented_patterns,20261229T182740,one time window: search_word,no index,50,2082,106,64,0,6348337746,6348337746
+documented_patterns,20261229T182740,one time window: search_word,index,50,1106,474,32,165,1569904657,1569904657

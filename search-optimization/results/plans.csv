@@ -1,0 +1,65 @@
+time_utc,table,predicate,index_in_plan
+2026-12-29T18:30,large,"search_word(message, 'NonInterac')",split
+2026-12-29T18:30,large,"search_word(message, 'NonInterac', case => 'insensitive')",split
+2026-12-29T18:30,large,"search_word(message, 'requests')",none
+2026-12-29T18:30,large,"search_word(message, 'NonInterac', 'Text')",split
+2026-12-29T18:30,large,"search_word(message, 'ab')",none
+2026-12-29T18:30,large,"search_word(message, 'abc')",split
+2026-12-29T18:30,large,"search_word(message, '7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36')",split
+2026-12-29T18:30,large,"search_substring(message, '7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36')",ngram
+2026-12-29T18:30,large,"search_substring(message, 'NonInterac')",ngram
+2026-12-29T18:30,large,"search_substring(message, 'nonInterac', case => 'insensitive')",ngram
+2026-12-29T18:30,large,"search_substring(message, 'abcd')",none
+2026-12-29T18:30,large,"search_substring(message, 'abcde')",none
+2026-12-29T18:30,large,"search_substring(message, 'requests')",none
+2026-12-29T18:30,large,message LIKE '%zqtimeout%',ngram
+2026-12-29T18:30,large,message LIKE '%zqtime%after%',ngram
+2026-12-29T18:30,large,"contains(message, 'zqtimeout')",ngram
+2026-12-29T18:30,large,lower(message) LIKE '%zqtimeout%',ngram
+2026-12-29T18:30,large,message RLIKE 'NonInterac',ngram
+2026-12-29T18:30,large,message RLIKE '(?i)NonInterac',ngram
+2026-12-29T18:30,large,message RLIKE 'NonInterac(\\s|$)',none
+2026-12-29T18:30,large,message RLIKE 'NonInterac.*Text',none
+2026-12-29T18:30,large,message RLIKE 'NonInterac|zqtimeout',none
+2026-12-29T18:30,large,message RLIKE 'NonInterac[a-z]*',none
+2026-12-29T18:30,large,message RLIKE '^gateway zqtimeout',none
+2026-12-29T18:30,large,"message RLIKE '[A-Za-z0-9+/=]{40,}'",none
+2026-12-29T18:30,large,"search_ip(message, '203.0.113.7')",none
+2026-12-29T18:30,large,"search_word(message, 'aaa111') OR search_word(message, 'bbb222')",split
+2026-12-29T18:30,large,"search_word(message, 'aaa111') OR id = 5",none
+2026-12-29T18:30,cmd_search,"search_substring(cmd, '-NoProf -NonInterac -OutPutFormat Text -Encod')",none
+2026-12-29T18:30,cmd_search,cmd LIKE '%-OutPutFormat%-Encod%',none
+2026-12-29T18:30,search,"search_substring(message, 'dst=203.0.113.200:8443')",none
+2026-12-29T18:30,search,"search_substring(message, '203.0.113.200')",none
+2026-12-29T19:07,large,"search_word(message, 'NonInterac')",split
+2026-12-29T19:07,large,"search_word(message, 'NonInterac', case => 'insensitive')",split
+2026-12-29T19:07,large,"search_word(message, 'requests')",none
+2026-12-29T19:07,large,"search_word(message, 'NonInterac', 'Text')",split
+2026-12-29T19:07,large,"search_word(message, 'ab')",none
+2026-12-29T19:07,large,"search_word(message, 'abc')",split
+2026-12-29T19:07,large,"search_word(message, '7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36')",split
+2026-12-29T19:07,large,"search_substring(message, '7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36')",none
+2026-12-29T19:07,large,"search_substring(message, 'NonInterac')",none
+2026-12-29T19:07,large,"search_substring(message, 'nonInterac', case => 'insensitive')",none
+2026-12-29T19:07,large,"search_substring(message, 'abcd')",none
+2026-12-29T19:08,large,"search_substring(message, 'abcde')",none
+2026-12-29T19:08,large,"search_substring(message, 'requests')",none
+2026-12-29T19:08,large,message LIKE '%zqtimeout%',none
+2026-12-29T19:08,large,message LIKE '%zqtime%after%',none
+2026-12-29T19:08,large,"contains(message, 'zqtimeout')",none
+2026-12-29T19:08,large,lower(message) LIKE '%zqtimeout%',none
+2026-12-29T19:08,large,message RLIKE 'NonInterac',none
+2026-12-29T19:08,large,message RLIKE '(?i)NonInterac',none
+2026-12-29T19:08,large,message RLIKE 'NonInterac(\\s|$)',none
+2026-12-29T19:08,large,message RLIKE 'NonInterac.*Text',none
+2026-12-29T19:08,large,message RLIKE 'NonInterac|zqtimeout',none
+2026-12-29T19:08,large,message RLIKE 'NonInterac[a-z]*',none
+2026-12-29T19:08,large,message RLIKE '^gateway zqtimeout',none
+2026-12-29T19:08,large,"message RLIKE '[A-Za-z0-9+/=]{40,}'",none
+2026-12-29T19:08,large,"search_ip(message, '203.0.113.7')",none
+2026-12-29T19:08,large,"search_word(message, 'aaa111') OR search_word(message, 'bbb222')",split
+2026-12-29T19:08,large,"search_word(message, 'aaa111') OR id = 5",none
+2026-12-29T19:08,cmd_search,"search_substring(cmd, '-NoProf -NonInterac -OutPutFormat Text -Encod')",none
+2026-12-29T19:08,cmd_search,cmd LIKE '%-OutPutFormat%-Encod%',none
+2026-12-29T19:08,search,"search_substring(message, 'dst=203.0.113.200:8443')",none
+2026-12-29T19:08,search,"search_substring(message, '203.0.113.200')",none
