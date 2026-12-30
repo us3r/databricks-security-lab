@@ -8,6 +8,7 @@ Serverless SQL warehouse, X-Small, Databricks SQL 2026.49, December 29, 2026. Re
 
 - [results/runs.csv](results/runs.csv): every timed query, with files and bytes read. Statement ids are removed.
 - [results/plans.csv](results/plans.csv): which predicates had the index in `EXPLAIN`, at 18:30 and again at 19:08 UTC. Between the two, the engine stopped using the SUBSTRING index on the largest table. I do not know why.
+- [RECHECK.md](RECHECK.md): the same check twelve hours after the build, with the index settings and the plans.
 - [QUERIES.md](QUERIES.md): the SQL of the main tests.
 
 `python3 summary.py` prints the medians. The article uses these runs:
