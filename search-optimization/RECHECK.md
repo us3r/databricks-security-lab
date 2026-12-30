@@ -6,7 +6,7 @@ On December 30 the execution profiles showed three strategies for the same UUID.
 
 With a warm cache the median was 0.92 s across five runs with the index and 8.61 s across 14 full scans, all between 11:41 and 12:55 UTC that day. After the change, none of 219 sampled SUBSTRING plans used the index. All 73 WORD control plans still used theirs.
 
-I do not know what triggered either change. The [maintenance history](#maintenance-of-the-index) shows that the index was clustered shortly before it left the plans on December 30.
+I do not know what triggered either change. The [maintenance history](#maintenance-of-the-index) shows that the index was clustered shortly before it left the plans on December 30. After that, [none of 122 different queries](#is-the-substring-index-still-eligible-after-clustering) used it.
 
 ## The two statements
 
@@ -279,6 +279,91 @@ Across two builds, automatic clustering was followed by the optimizer no longer 
 That makes clustering the leading hypothesis for the loss of the index. It is not proof. The history does not show whether file count, physical layout, updated metadata, optimizer cost estimates or something else explains the change. The WORD index on the same table was also clustered on December 29, from 16 to 41 files, and is still used.
 
 The drop from all n-grams to three is a separate observation, and I have no explanation for it.
+
+### Is the SUBSTRING index still eligible after clustering?
+
+After clustering, I could not find a query that used the SUBSTRING index on this table.
+
+These are `EXPLAIN FORMATTED` checks from December 30, 16:11 to 16:20 UTC. No search was run and nothing was changed. The baseline was this query, and I varied the predicate, the date range and the selected columns:
+
+```sql
+EXPLAIN FORMATTED
+SELECT count(*) AS hits, max(event_date) AS last
+FROM so_large
+WHERE search_substring(message, '7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36');
+```
+
+| Check | SUBSTRING in the plan |
+|---|---:|
+| Order comments, all distinct queries | 0 of 122 |
+| 105 of these predicates, Order comments | 0 of 105 |
+| The same 105 predicates, Windows events | 77 of 105 |
+| 9 predicates that used the index on December 29 at 18:30, again at 19:07 to 19:08 | 0 of 9 |
+| 8 different `SELECT` lists for the same UUID | 0 of 8 |
+| 10 date ranges for the same UUID, from one day to the full history | 0 of 10 |
+
+The 105 predicates are part of the 122 queries. They cover patterns from 4 to 45 characters, rare, absent and common text, and `search_substring`, `contains`, `startswith`, `endswith`, `LIKE`, `ILIKE`, `RLIKE` and `instr`. Patterns of 4 and 5 characters, `startswith`, `LIKE 'x%'` and `instr` did not use the index on Windows events either.
+
+This does not prove that no query can use the index.
+
+#### The WORD index as a control
+
+The WORD index on the same column was still used, but not for every search:
+
+```sql
+EXPLAIN FORMATTED
+SELECT count(*) AS hits, max(event_date) AS last
+FROM so_large
+WHERE event_date BETWEEN DATE '<from>' AND DATE '<to>'
+  AND search_word(message, 'mimikatz');
+```
+
+| Date range around May 5, 1996 | `mimikatz`, not in the data | `requests`, in about 227 million rows |
+|---|---|---|
+| 1 and 7 days | not used | not tested |
+| 30 to 55 days | not used | not used |
+| 60 to 90 days | used | not used |
+| 180 days to 4 years | used | not tested |
+| No date filter | used | not used |
+
+The choice changes between 55 and 60 days of data. That fits a decision that depends on how much of the table has to be read and how common the word is. The plans do not show the cost, and I do not know whether WORD and SUBSTRING follow the same rules.
+
+#### Files in the indexes
+
+Clustering writes smaller files. Sizes come from the operation metrics:
+
+| Clustering | Average removed | Average added | Files before | Files after | Net |
+|---|---:|---:|---:|---:|---:|
+| Order comments, SUBSTRING, first build | 163.4 MiB | 50.8 MiB | 96 | 291 | +195 |
+| Order comments, SUBSTRING, second build | 163.8 MiB | 51.7 MiB | 96 | 291* | +195 |
+| Order comments, WORD | 146.4 MiB | 52.6 MiB | 16* | 41 | +25 |
+| Mixed logs, SUBSTRING | 154.9 MiB | 49.6 MiB | 122* | 328 | +206 |
+| Windows events, SUBSTRING | 200.3 MiB | 54.8 MiB | 6* | 22 | +16 |
+
+\* Calculated from the files removed and added. The other totals are the files scanned by ANALYZE, except 96 for the first build, which is from the query profile.
+
+| Index | Index files / table files | Index size / table size | In the plan |
+|---|---:|---:|---|
+| Order comments, SUBSTRING, before clustering | 96 / 256 | 0.69 | yes |
+| Order comments, SUBSTRING, after clustering | 291 / 256 | 0.69 | no |
+| Order comments, WORD | 41 / 256 | 0.10 | yes |
+| Mixed logs, SUBSTRING | 328 / 64 | 2.39 | no |
+| Mixed logs, WORD | 67 / 64 | 1.01 | yes |
+| Command lines, SUBSTRING | 52 / 64 | 1.50 | one of the patterns I tried |
+| Command lines, WORD | 30 / 64 | 0.73 | yes |
+| Windows events, SUBSTRING | 22 / 16 | 0.90 | yes |
+| Windows events, WORD | 3 / 16 | 0.26 | yes |
+
+"Yes" means that at least one search used the index. Mixed logs had 64 files when its indexes were clustered and analyzed. A later test added 10 rows in one more file.
+
+- **Total size:** clustering changed the size of the Order comments SUBSTRING index by less than 0.04 percent in both builds, so size alone does not explain the change.
+- **File size:** WORD on the same table and SUBSTRING on Windows events have files of about the same size and are still used.
+- **More index files than table files:** this is also true for two indexes that are still used, so it is not enough to explain it.
+- **Number of files:** the indexes with 96 files or fewer were used at least once and the two with 291 or more were not. That is too few cases to call it a limit.
+
+The evidence points to something that affects this SUBSTRING index as a whole and not only the three searches I monitored. I have not established whether it is cost, the physical layout, an internal rule or something else.
+
+Every checked query is in [results/eligibility.csv](results/eligibility.csv) and the file metrics are in [results/index_files.csv](results/index_files.csv).
 
 ### The same UUID, with the index and without it
 
