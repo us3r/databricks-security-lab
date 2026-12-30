@@ -58,4 +58,4 @@ December 30, 12:04:04, WORD index:
 
 ## Open: index cache hits
 
-The two warm runs with the index have the same index files, row groups and rows, but the index cache hits differ by about 27 times. I do not know why. [RECHECK.md](RECHECK.md#hypothesis-the-first-search-and-the-cache) has what I know so far.
+The two warm UUID runs read the same number of index files and row groups and scanned the same number of index rows. The index scan reported about 27 times as many cache-hit bytes on December 30. I do not know why. [RECHECK.md](RECHECK.md#hypothesis-the-first-search-and-the-cache) has what I know so far.

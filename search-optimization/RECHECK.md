@@ -1,5 +1,30 @@
 # Is the SUBSTRING index used?
 
+I built the SUBSTRING index twice on the same 1.5-billion-row TPC-H order comments table. Both times the index appeared in the plan for a UUID search and later disappeared.
+
+On December 30 the execution profiles showed three strategies for the same UUID. The first index scan filtered on 32 n-grams, the next on three. The later run read all 256 table files without an index scan.
+
+With a warm cache the median was 0.92 s across five runs with the index and 8.61 s across 14 full scans, all between 11:41 and 12:55 UTC that day. After the change, none of 219 sampled SUBSTRING plans used the index. All 73 WORD control plans still used theirs.
+
+I do not know what triggered either change.
+
+## The two statements
+
+The plan checks and the timed searches have the same `WHERE` and a different `SELECT`:
+
+```sql
+-- plan checks
+EXPLAIN FORMATTED
+SELECT count(*) FROM so_large WHERE <predicate>;
+
+-- timed searches and profiles
+SELECT count(*) AS hits, max(event_date) AS last FROM so_large WHERE <predicate>;
+```
+
+I monitored index selection with `COUNT(*)` queries. The timed searches also returned `MAX(event_date)`. The time windows of the plan changes apply to the sampled plans only. The profiles show what the timed queries executed. Some of the December 29 checks used `EXPLAIN` without `FORMATTED`. The December 30 statements are in [QUERIES.md](QUERIES.md).
+
+## Checks
+
 Order comments table, 1.5 billion rows, 256 files, Databricks SQL 2026.49. Table and index names are shortened, and the output is cut to the lines that matter.
 
 | Check (UTC) | SUBSTRING in the plan | WORD in the plan |
@@ -88,7 +113,7 @@ RequiredDataFilters: [(pattern = mimikatz)]
 
 ## 3. Files read and time
 
-December 30, 06:35 UTC, median of three runs, compilation plus execution. Files come from the query history.
+December 30, 06:35 UTC, median of three timed searches (the second statement above), compilation plus execution. Files come from the query history. The index column comes from the `COUNT(*)` plan.
 
 | Query | Index in the plan | Files read | Time |
 |---|---|---|---|
@@ -111,30 +136,47 @@ SUBSTRING in the plan for four patterns: a full UUID, its first 13 characters, a
 
 I disabled SUBSTRING on the Order comments table at 11:41 UTC, enabled it again and saved the plans every 30 seconds until 12:58. WORD was not changed. The index was used again, and after about 23 minutes the plans went back to a full scan. I do not know the reason for either change.
 
-### Plans over time
+### Timed runs and sampled plans
 
-Solid boxes are observed runs and plans. Index rows are the rows the index scan returned. Dashed boxes are the time between two observations, in which the plan changed.
+Both frames are about the same UUID. "Timed runs" is what the timed queries executed, from the profiles. "Sampled plans" is the `COUNT(*)` plan, sampled about every 30 seconds. A dashed box is the interval between two samples, with the change somewhere inside it.
 
 ```mermaid
 flowchart TB
-    A["<b>11:58:02 run</b><br/>Index, 32 n-grams<br/>Index rows: 15,109<br/>Table files read: 1 of 256<br/>8.29 s, cold cache"]
-    W1(["Plan changed between<br/>11:58:32.8 and 11:58:35.6"])
-    B["<b>11:58:35 run</b><br/>Index, 3 n-grams<br/>Index rows: 3<br/>Table files read: 1 of 256<br/>1.15 s, warm cache"]
-    W2(["Plan changed between<br/>12:21:30.4 and 12:21:59.2"])
-    C["<b>12:22:04 run</b><br/>Full scan, no index<br/>Table files read: 256 of 256<br/>8.77 s, warm cache"]
-    D["<b>Plans, 12:21:59 to 12:58</b><br/>SUBSTRING used: 0 of 219<br/>WORD used: 73 of 73"]
-    A -.-> W1 -.-> B -.-> W2 -.-> C --> D
+    subgraph T["Timed runs (profiles)"]
+        direction TB
+        A["<b>11:58:02</b><br/>Index, 32 n-grams<br/>Index rows: 15.11 K<br/>Table files: 1 of 256<br/>8.29 s, cold cache"]
+        B["<b>11:58:35</b><br/>Index, 3 n-grams<br/>Index rows: 3<br/>Table files: 1 of 256<br/>1.15 s, warm cache"]
+        C["<b>12:22:04</b><br/>Full scan, no index<br/>Table files: 256 of 256<br/>8.77 s, warm cache"]
+        A --> B --> C
+    end
+    subgraph P["Sampled plans (EXPLAIN)"]
+        direction TB
+        P1["<b>11:58:29 to 11:58:31</b><br/>Index, 32 n-grams"]
+        W1(["No sample between<br/>11:58:31.6 and 11:58:59.3"])
+        P2["<b>11:58:59 to 12:21:29</b><br/>Index, 3 n-grams"]
+        W2(["No sample between<br/>12:21:29.2 and 12:21:59.2"])
+        P3["<b>12:21:59 to 12:58</b><br/>Full scan, no index"]
+        P1 -.-> W1 -.-> P2 -.-> W2 -.-> P3
+    end
     classDef index fill:#1f6feb,stroke:#0b3d91,color:#ffffff
     classDef scan fill:#b35900,stroke:#7a3d00,color:#ffffff
     classDef between fill:#eaeef2,stroke:#57606a,color:#1f2328,stroke-dasharray:5 4
-    classDef result fill:#57606a,stroke:#32383f,color:#ffffff
-    class A,B index
-    class C scan
+    class A,B,P1,P2 index
+    class C,P3 scan
     class W1,W2 between
-    class D result
+    style T fill:none,stroke:#57606a
+    style P fill:none,stroke:#57606a
 ```
 
-The 219 plans are three SUBSTRING searches, 73 plans each: a UUID in the data, a UUID that is not in the data and `LIKE '%zqtimeout%'`.
+The intervals for each search, by the start time of the `EXPLAIN` statement:
+
+| Search | Many to three n-grams | Three n-grams to no index |
+|---|---|---|
+| `search_substring`, UUID in the data | 32 to 3, 11:58:31.6 to 11:58:59.3 | 12:21:29.2 to 12:21:59.2 |
+| `search_substring`, UUID not in the data | 32 to 3, 11:58:32.8 to 11:59:00.5 | 12:21:30.4 to 12:22:00.4 |
+| `LIKE '%zqtimeout%'` | 5 to 3, 11:58:32.4 to 11:59:00.1 | 12:21:30.1 to 12:22:00.0 |
+
+After that I sampled each of the three searches 73 times, until 12:58. None of the 219 plans used the SUBSTRING index. The control, `search_word(message, 'mimikatz')`, used the WORD index in 73 of 73. These are plans, not timed searches.
 
 ### The same UUID, with the index and without it
 
@@ -169,11 +211,11 @@ flowchart TB
     style S fill:none,stroke:#b35900
 ```
 
-Files and rows come from one profile for each side (11:58:35 and 12:22:04). Times are medians with a warm cache, 5 runs with the index and 12 without. The profiles are in [PROFILES.md](PROFILES.md).
+Files and rows come from one profile for each side (11:58:35 and 12:22:04). Times are medians of compilation plus execution, 5 warm runs with the index (921 ms) and 14 without (8,612.5 ms, from 7.35 s to 11.53 s). They ran between 11:41 and 12:55 UTC, four of them before the new index was ready. The three runs from 06:35 in section 3 are not included. The 99.61% counts table files only. The search with the index also read all 96 index files. The profiles are in [PROFILES.md](PROFILES.md).
 
 ### Hypothesis: the first search and the cache
 
-This is not tested. The same UUID search, with the same three n-grams and the same index size, reported very different bytes read after the two builds. The first search on each new index was also different:
+This is not tested. The same UUID search, with the same three n-grams and nearly identical selected file sizes, reported very different bytes read after the two builds. The first search on each new index was also different:
 
 | Start (UTC) | Search | `read_bytes` | From cache |
 |---|---|---:|---:|

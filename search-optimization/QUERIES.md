@@ -533,3 +533,37 @@ SELECT count(*) AS hits, max(event_date) AS last FROM so_large WHERE message RLI
 SELECT count(*) AS hits, max(event_date) AS last FROM so_large WHERE search_word(message, 'NonInterac') AND message RLIKE '(?i)-NonInterac(\\s|$)';
 ```
 
+## Order comments: plans sampled on December 30 (RECHECK.md)
+
+**UUID in the data**
+```sql
+EXPLAIN FORMATTED SELECT count(*) FROM so_large WHERE search_substring(message, '7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36');
+```
+
+**UUID not in the data**
+```sql
+EXPLAIN FORMATTED SELECT count(*) FROM so_large WHERE search_substring(message, '9f1c2ab7-44d0-4c1e-a7b3-0d5e6f7a8b9c');
+```
+
+**LIKE**
+```sql
+EXPLAIN FORMATTED SELECT count(*) FROM so_large WHERE message LIKE '%zqtimeout%';
+```
+
+**WORD control**
+```sql
+EXPLAIN FORMATTED SELECT count(*) FROM so_large WHERE search_word(message, 'mimikatz');
+```
+
+## Order comments: timed searches on December 30 (RECHECK.md, PROFILES.md)
+
+**UUID in the data**
+```sql
+SELECT count(*) AS hits, max(event_date) AS last FROM so_large WHERE search_substring(message, '7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36');
+```
+
+**WORD control**
+```sql
+SELECT count(*) AS hits, max(event_date) AS last FROM so_large WHERE search_word(message, 'mimikatz');
+```
+

@@ -70,6 +70,12 @@ section("Patterns from the documentation, and regex", script("published.py", "qu
 section("Order comments, 1.5 billion rows: table", script("large.py", "setup"))
 section("Order comments: indexes", script("large.py", "enable"))
 section("Order comments: queries (the same before and after the index)", script("large.py", "run"))
+UUID = "7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36"
+CHECKS = (("UUID in the data", f"search_substring(message, '{UUID}')"),
+          ("UUID not in the data", "search_substring(message, '9f1c2ab7-44d0-4c1e-a7b3-0d5e6f7a8b9c')"),
+          ("LIKE", "message LIKE '%zqtimeout%'"), ("WORD control", "search_word(message, 'mimikatz')"))
+section("Order comments: plans sampled on December 30 (RECHECK.md)", [(n, f"EXPLAIN FORMATTED SELECT count(*) FROM so_large WHERE {p}") for n, p in CHECKS])
+section("Order comments: timed searches on December 30 (RECHECK.md, PROFILES.md)", [(n, f"SELECT count(*) AS hits, max(event_date) AS last FROM so_large WHERE {p}") for n, p in (CHECKS[0], CHECKS[3])])
 sys.stdout = sys.__stdout__
 Path("QUERIES.md").write_text("\n".join(out) + "\n")
 print(sum(x == "```sql" for x in out), "queries")
