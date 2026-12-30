@@ -6,7 +6,7 @@ On December 30 the execution profiles showed three strategies for the same UUID.
 
 With a warm cache the median was 0.92 s across five runs with the index and 8.61 s across 14 full scans, all between 11:41 and 12:55 UTC that day. After the change, none of 219 sampled SUBSTRING plans used the index. All 73 WORD control plans still used theirs.
 
-I do not know what triggered either change.
+I do not know what triggered either change. The [maintenance history](#maintenance-of-the-index) shows that the index was clustered shortly before it left the plans on December 30.
 
 ## The two statements
 
@@ -177,6 +177,108 @@ The intervals for each search, by the start time of the `EXPLAIN` statement:
 | `LIKE '%zqtimeout%'` | 5 to 3, 11:58:32.4 to 11:59:00.1 | 12:21:30.1 to 12:22:00.0 |
 
 After that I sampled each of the three searches 73 times, until 12:58. None of the 219 plans used the SUBSTRING index. The control, `search_word(message, 'mimikatz')`, used the WORD index in 73 of 73. These are plans, not timed searches.
+
+### Maintenance of the index
+
+Predictive optimization maintains the index in the background. Its history is in a system table:
+
+```sql
+SELECT start_time, end_time, table_name, operation_type, operation_status, operation_metrics
+FROM system.storage.predictive_optimization_operations_history
+WHERE start_time >= '2026-12-29'
+ORDER BY start_time;
+```
+
+All operations reported for the table and its two indexes, in UTC. All of them were successful. I read the history on December 30 at 15:36, and later entries are possible.
+
+| Date | Start | End | Object | Operation | Files |
+|---|---|---|---|---|---|
+| Dec 29 | 18:12:48.2 | 18:15:36.7 | WORD | REFRESH_INDEX, regular | |
+| Dec 29 | 18:13:11.2 | 18:13:18.0 | WORD | REFRESH_INDEX, delete | |
+| Dec 29 | 18:13:41.9 | 18:13:48.3 | SUBSTRING | REFRESH_INDEX, delete | |
+| Dec 29 | 18:14:11.6 | 18:17:57.1 | SUBSTRING | REFRESH_INDEX, regular | |
+| Dec 29 | 18:31:23.2 | 18:31:57.5 | WORD | CLUSTERING | 14 removed, 39 added |
+| Dec 29 | 18:32:01.9 | 18:34:25.5 | SUBSTRING | CLUSTERING | 88 removed, 283 added |
+| Dec 29 | 18:44:02.6 | 18:44:09.5 | WORD | REFRESH_INDEX, regular | |
+| Dec 29 | 18:44:02.6 | 18:44:11.1 | SUBSTRING | REFRESH_INDEX, regular | |
+| Dec 29 | 19:19:43.9 | 19:20:31.4 | table | ANALYZE | 256 scanned |
+| Dec 29 | 19:35:06.7 | 19:35:16.6 | WORD | ANALYZE | 41 scanned |
+| Dec 29 | 19:35:19.5 | 19:35:38.0 | SUBSTRING | ANALYZE | 291 scanned |
+| Dec 30 | 11:49:02.9 | 11:58:10.4 | SUBSTRING | REFRESH_INDEX, regular | |
+| Dec 30 | 11:49:57.3 | 11:50:14.1 | SUBSTRING | REFRESH_INDEX, delete | |
+| Dec 30 | 12:14:50.8 | 12:15:13.9 | SUBSTRING | ANALYZE | 96 scanned |
+| Dec 30 | 12:18:52.9 | 12:21:22.5 | SUBSTRING | CLUSTERING | 90 removed, 285 added |
+
+Clustering added the same number of SUBSTRING index files after both builds:
+
+| SUBSTRING index files | December 29 | December 30 |
+|---|---:|---:|
+| Before | 96 | 96 |
+| Removed | 88 | 90 |
+| Added | 283 | 285 |
+| Net increase | 195 | 195 |
+| After | 291 | 291* |
+
+\* An estimate, 96 - 90 + 285. On December 29 the later ANALYZE scanned 291 files.
+
+The diagram is for the existing UUID on December 30. The lines show order in time and nothing else.
+
+```mermaid
+flowchart TB
+    subgraph G1["Fewer n-grams"]
+        direction TB
+        M1[["<b>11:49:03 to 11:58:10</b><br/>REFRESH_INDEX"]]
+        P1["<b>11:58:29 to 11:58:31</b><br/>Plans: index, 32 n-grams"]
+        W1(["No sample between<br/>11:58:31.6 and 11:58:59.3"])
+        P2["<b>11:58:59 to 12:14:29</b><br/>Plans: index, 3 n-grams"]
+        M1 --- P1 --- W1 --- P2
+    end
+    subgraph G2["Index no longer selected"]
+        direction TB
+        M2[["<b>12:14:51 to 12:15:14</b><br/>ANALYZE<br/>96 files scanned"]]
+        P3["<b>12:14:59 to 12:18:29</b><br/>Plans: index, 3 n-grams"]
+        M3[["<b>12:18:53 to 12:21:22</b><br/>CLUSTERING<br/>96 to about 291 files"]]
+        P4["<b>12:18:59 to 12:21:29</b><br/>Plans: index, 3 n-grams<br/>5 during clustering, 1 after"]
+        W2(["No sample between<br/>12:21:29.2 and 12:21:59.2"])
+        P5["<b>12:21:59 to 12:58</b><br/>Plans: full scan"]
+        M2 --- P3 --- M3 --- P4 --- W2 --- P5
+    end
+    G1 --- G2
+    classDef maint fill:#6e40c9,stroke:#3c1e70,color:#ffffff
+    classDef index fill:#1f6feb,stroke:#0b3d91,color:#ffffff
+    classDef scan fill:#b35900,stroke:#7a3d00,color:#ffffff
+    classDef between fill:#eaeef2,stroke:#57606a,color:#1f2328,stroke-dasharray:5 4
+    class M1,M2,M3 maint
+    class P1,P2,P3,P4 index
+    class P5 scan
+    class W1,W2 between
+    style G1 fill:none,stroke:#57606a
+    style G2 fill:none,stroke:#57606a
+```
+
+Purple is maintenance, blue is a plan with the index, orange is a full scan and a dashed box is the interval between two samples.
+
+Time from the end of clustering (12:21:22.466) to the start of the `EXPLAIN` statement, calculated before rounding:
+
+| Search | Last plan with the index | First plan without it |
+|---|---:|---:|
+| `search_substring`, UUID in the data | 6.8 s | 36.8 s |
+| `LIKE '%zqtimeout%'` | 7.6 s | 37.5 s |
+| `search_substring`, UUID not in the data | 8.0 s | 37.9 s |
+
+- All three SUBSTRING searches had plans with the index throughout clustering, in five samples each.
+- Each search had one more plan with the index after clustering completed.
+- The first plans without the index started less than 38 seconds after clustering completed.
+- The WORD control used its index in every sample, from 11:40 to 12:58.
+- ANALYZE ended more than six minutes before the index left the plans. The plans did not change in between.
+- No reported operation overlaps the drop from 32 n-grams to three. The refresh ended 21.1 s before the last plan with 32 for the UUID in the data.
+- On December 29 I only know that the index left the plans between 18:30 and 19:07. That window is much wider. It contains the clustering and also a regular refresh at 18:44.
+
+Across two builds, automatic clustering was followed by the optimizer no longer selecting the SUBSTRING index. Both builds started with 96 index files and appear to have reached 291 after clustering.
+
+That makes clustering the leading hypothesis for the loss of the index. It is not proof. The history does not show whether file count, physical layout, updated metadata, optimizer cost estimates or something else explains the change. The WORD index on the same table was also clustered on December 29, from 16 to 41 files, and is still used.
+
+The drop from all n-grams to three is a separate observation, and I have no explanation for it.
 
 ### The same UUID, with the index and without it
 
