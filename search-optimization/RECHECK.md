@@ -106,3 +106,92 @@ SUBSTRING in the plan for four patterns: a full UUID, its first 13 characters, a
 | Command lines | 1 of 4 (the full UUID, which is in the data) |
 | Mixed logs | 0 of 4 |
 | Order comments | 0 of 4 |
+
+## 5. Second build, December 30
+
+I disabled SUBSTRING on the Order comments table at 11:41 UTC, enabled it again and saved the plans every 30 seconds until 12:58. WORD was not changed. The index was used again, and after about 23 minutes the plans went back to a full scan. I do not know the reason for either change.
+
+### Plans over time
+
+Solid boxes are observed runs and plans. Index rows are the rows the index scan returned. Dashed boxes are the time between two observations, in which the plan changed.
+
+```mermaid
+flowchart TB
+    A["<b>11:58:02 run</b><br/>Index, 32 n-grams<br/>Index rows: 15,109<br/>Table files read: 1 of 256<br/>8.29 s, cold cache"]
+    W1(["Plan changed between<br/>11:58:32.8 and 11:58:35.6"])
+    B["<b>11:58:35 run</b><br/>Index, 3 n-grams<br/>Index rows: 3<br/>Table files read: 1 of 256<br/>1.15 s, warm cache"]
+    W2(["Plan changed between<br/>12:21:30.4 and 12:21:59.2"])
+    C["<b>12:22:04 run</b><br/>Full scan, no index<br/>Table files read: 256 of 256<br/>8.77 s, warm cache"]
+    D["<b>Plans, 12:21:59 to 12:58</b><br/>SUBSTRING used: 0 of 219<br/>WORD used: 73 of 73"]
+    A -.-> W1 -.-> B -.-> W2 -.-> C --> D
+    classDef index fill:#1f6feb,stroke:#0b3d91,color:#ffffff
+    classDef scan fill:#b35900,stroke:#7a3d00,color:#ffffff
+    classDef between fill:#eaeef2,stroke:#57606a,color:#1f2328,stroke-dasharray:5 4
+    classDef result fill:#57606a,stroke:#32383f,color:#ffffff
+    class A,B index
+    class C scan
+    class W1,W2 between
+    class D result
+```
+
+The 219 plans are three SUBSTRING searches, 73 plans each: a UUID in the data, a UUID that is not in the data and `LIKE '%zqtimeout%'`.
+
+### The same UUID, with the index and without it
+
+```mermaid
+flowchart TB
+    Q["Search for one UUID<br/>1.5 billion rows"]
+    subgraph I["With the index"]
+        direction TB
+        I1["Index files read<br/>96 of 96"] --> I2["Index rows scanned<br/>48,787,946"]
+        I2 --> I3["Index rows returned<br/>3"] --> I4["Bitmap intersection"]
+        I4 --> I5["Table files read<br/><b>1 of 256</b>"] --> I6["Table rows scanned<br/>4,987,518"]
+        I6 --> I7["1 matching event<br/><b>0.92 s</b> median"]
+    end
+    subgraph S["Full scan"]
+        direction TB
+        S1["No index scan"] --> S2["Table files read<br/><b>256 of 256</b>"]
+        S2 --> S3["Table rows scanned<br/>1,500,000,056"]
+        S3 --> S4["1 matching event<br/><b>8.61 s</b> median"]
+    end
+    R["With the index<br/><b>99.61% fewer table files</b><br/><b>about 9.35x faster</b>"]
+    Q --> I
+    Q --> S
+    I --> R
+    S --> R
+    classDef index fill:#1f6feb,stroke:#0b3d91,color:#ffffff
+    classDef scan fill:#b35900,stroke:#7a3d00,color:#ffffff
+    classDef result fill:#57606a,stroke:#32383f,color:#ffffff
+    class I1,I2,I3,I4,I5,I6,I7 index
+    class S1,S2,S3,S4 scan
+    class Q,R result
+    style I fill:none,stroke:#1f6feb
+    style S fill:none,stroke:#b35900
+```
+
+Files and rows come from one profile for each side (11:58:35 and 12:22:04). Times are medians with a warm cache, 5 runs with the index and 12 without. The profiles are in [PROFILES.md](PROFILES.md).
+
+### Hypothesis: the first search and the cache
+
+This is not tested. The same UUID search, with the same three n-grams and the same index size, reported very different bytes read after the two builds. The first search on each new index was also different:
+
+| Start (UTC) | Search | `read_bytes` | From cache |
+|---|---|---:|---:|
+| Dec 29, 18:19:50 | first search on the first index, a different text | 1,000,735,950 | 43% |
+| Dec 29, 18:19:53 | the UUID | 658,017,478 | 100% |
+| Dec 29, 18:20:45 | the UUID | 789,888,034 | 100% |
+| Dec 30, 11:58:02 | first search on the second index, the UUID, 32 n-grams | 16,362,326,303 | 0% |
+| Dec 30, 11:58:35 and four later runs | the UUID, 3 n-grams | 16,337,620,340 | 100% |
+
+On December 29 the same search on the same index reported two values, so the number is not fixed for a query and an index. It may depend on what the first search put in the cache.
+
+Four numbers that are easy to mix up:
+
+| Number | What it is | UUID, Dec 29, 18:19:53 | UUID, Dec 30, 11:58:35 |
+|---|---|---:|---:|
+| `read_bytes` | whole query, from the query history | 658,017,478 | 16,337,620,340 |
+| Cache hits and misses | one scan, from the profile (here the index scan) | 563.13 MB and 0 | 15.15 GB and 0 |
+| `read_files_bytes` | full size of the selected files, index and table | 16,326,951,198 | 16,327,522,805 |
+| Data decoded | not reported | unknown | unknown |
+
+In the profiles, `read_bytes` equals the cache hits and misses of all scans, within rounding. It should not be read as the amount of data the query processed.
