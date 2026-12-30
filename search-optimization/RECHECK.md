@@ -32,21 +32,47 @@ The history has one entry, version 0, `CREATE TABLE AS SELECT`. The table is man
 
 ## 2. The plans
 
+### The same UUID search, with and without the index
+
 ```sql
-EXPLAIN FORMATTED
+EXPLAIN
 SELECT count(*) FROM so_large
 WHERE search_substring(message, '7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36');
 ```
 
-```text
-+- PhotonProject (2)
-   +- PhotonScan parquet so_large (1)
+Both plans are from this statement on version 0 of the table. `...` marks what I left out, and the indentation is reduced.
 
-(1) PhotonScan parquet so_large
-RequiredDataFilters: [search_substring(message, [7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36], case => sensitive)]
+December 29, 18:29 UTC, the index is used:
+
+```text
++- PhotonUnion Generic
+   :- PhotonProject
+   :  +- PhotonFilter (_metadata.base_row_id > 1495013917)
+   :     +- ...
+   :        +- PhotonScan parquet so_large[message, ...]
+   +- PhotonProject
+      +- PhotonFilter (_metadata.base_row_id <= 1495013917)
+         +- ...
+            +- PhotonScan parquet so_large[message, ...]
+               +- Subquery
+                  +- ...
+                     +- PhotonFilter (((term_count = 3) AND (octet_length(intersection) > 0)) OR (term_count > 3))
+                        +- ...
+                           +- PhotonScan parquet __databricks_internal_index_table_..._search_index_ngram_message_...[path,pattern,bitmap,bitmap_id] DataFilters: [pattern IN (6707,14806,16685)], ...
 ```
 
-One scan of the table and no index. The WORD search has a subquery that reads the index:
+December 30, 11:16 UTC, the index is not used:
+
+```text
++- PhotonProject
+   +- PhotonScan parquet so_large[message] DataFilters: [search_substring(message, [7d3f0c52-9b1e-4e6a-8f27-5a90c1d4be36], case => sensitive)], ...
+```
+
+The first plan reads the index in a subquery before it reads the table. In the second there is one scan of the table and no index.
+
+### The WORD index on the same table
+
+December 30. This index is still used, and the plan has a subquery that reads it:
 
 ```sql
 EXPLAIN FORMATTED
@@ -59,8 +85,6 @@ Subquery:1 Hosting operator id = 5 Hosting Expression = base_row_id IN subquery
 (18) PhotonScan parquet __databricks_internal_index_table_..._search_index_split_message_...
 RequiredDataFilters: [(pattern = mimikatz)]
 ```
-
-A plan that uses the SUBSTRING index has `search_index_ngram` in that place.
 
 ## 3. Files read and time
 
